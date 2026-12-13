@@ -1,0 +1,19 @@
+/target
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.priv
+/relatorios
+build-log.txt
+
+# Local to the author's PC: not published
+local.bat
+diagnostico.bat
+diagnostico.txt
+coletar-telaazul.bat
+testar.bat
+COMO-TESTAR.md
+PROJECT_CONTEXT.md
+docs/DESIGN.md

@@ -1,0 +1,8 @@
+# Endurecimento dos executáveis no Windows:
+# - crt-static: o runtime C vai dentro do .exe (não depende do VCRUNTIME140.dll
+#   instalado nem o procura em pastas).
+# - /DEPENDENTLOADFLAG:0x800: as DLLs importadas só são procuradas no System32,
+#   nunca na pasta de onde o .exe foi aberto (ex.: Downloads).
+# - control-flow-guard: proteção do Windows contra desvio de chamadas.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=/DEPENDENTLOADFLAG:0x800", "-C", "control-flow-guard=yes"]

@@ -1,0 +1,846 @@
+# pt	en (origem em português, TAB, tradução; faltas: tools/i18n_extract.py --missing en)
+este comando muda a proteção: abra o terminal como administrador	this command changes the protection: open the terminal as administrator
+dados:        {}	data:         {}
+serviço:      {}	service:      {}
+não instalado	not installed
+firewall:     modo {}{}	firewall:     mode {}{}
+*** ISOLAMENTO ATIVO: rede cortada ***	*** ISOLATION ON: network cut ***
+furtivo:      {}	stealth:      {}
+ligado (entrada recusada)	on (incoming refused)
+filtros:      {}	filters:      {}
+{} ativos no Windows	{} active in Windows
+não consultei ({})	could not check ({})
+regras:       {}	rules:        {}
+zonas ativas: {}	active zones: {}
+banidos:      {}	banned:       {}
+quarentena:   {} arquivo(s)	quarantine:   {} file(s)
+vigiando:     {}	watching:     {}
+nenhuma pasta	no folder
+aviso: {}	warning: {}
+Últimos eventos:	Latest events:
+modo: {}{}	mode: {}{}
+(ISOLAMENTO ATIVO)	(ISOLATION ON)
+sem regras	no rules
+filtros no plano: {}	filters in the plan: {}
+modo deve ser 'livre' ou 'restrito'	mode must be 'livre' or 'restrito'
+Firewall em modo {}	Firewall in {} mode
+alvo deve ser um IP/rede ou o caminho completo de um executável (ex.: C:\\pasta\\app.exe)	target must be an IP/network or the full path of an executable (e.g. C:\\folder\\app.exe)
+aviso: {} não existe agora; a regra só vale quando o arquivo existir	warning: {} does not exist right now; the rule only applies once the file exists
+Regra de firewall adicionada	Firewall rule added
+número de regra inválido (veja 'mortalbow fw')	invalid rule number (see 'mortalbow fw')
+Regra de firewall removida	Firewall rule removed
+nome de zona inválido	invalid zone name
+zona '{}' não existe (veja 'mortalbow fw zonas')	zone '{}' does not exist (see 'mortalbow fw zonas')
+zona '{}' não está ativa	zone '{}' is not active
+Zona {}: {}	Zone {}: {}
+uso: fw | fw modo <livre|restrito> | fw permitir|bloquear <app ou ip> | fw remover <n> | fw zonas | fw zona ativar|desativar <nome> | fw aplicar	usage: fw | fw modo <livre|restrito> | fw permitir|bloquear <app or ip> | fw remover <n> | fw zonas | fw zona ativar|desativar <name> | fw aplicar
+uso: isolate on|off	usage: isolate on|off
+Isolamento ativado: rede cortada	Isolation on: network cut
+Isolamento desativado	Isolation off
+uso: set <chave> <valor>   (chaves: veja config.txt)	usage: set <key> <value>   (keys: see config.txt)
+para listas use: watch, protect, trust, ou edite config.txt	for lists use: watch, protect, trust, or edit config.txt
+valor recusado ({})	value refused ({})
+Configuração alterada	Setting changed
+gravado: {} = {}	saved: {} = {}
+{}: não é uma pasta	{}: not a folder
+uso: watch [list] | watch add <pasta> | watch remove <pasta>	usage: watch [list] | watch add <folder> | watch remove <folder>
+pastas vigiadas: {}	watched folders: {}
+uso: stealth on|off	usage: stealth on|off
+Modo furtivo ligado: conexões de entrada recusadas	Stealth mode on: incoming connections refused
+Modo furtivo desligado	Stealth mode off
+nenhuma pasta protegida	no protected folder
+isca intacta	decoy intact
+ISCA SUMIU	DECOY MISSING
+ISCA ALTERADA	DECOY CHANGED
+sem isca	no decoy
+não plantei a isca: {}	could not plant the decoy: {}
+protegida: {}	protected: {}
+isca: {} (não apague nem edite)	decoy: {} (do not delete or edit it)
+uso: protect [list] | protect add <pasta> | protect remove <pasta>	usage: protect [list] | protect add <folder> | protect remove <folder>
+uso: trust <nome ou trecho do caminho do programa>  (ex.: trust zoom.exe)	usage: trust <name or part of the program path>  (e.g. trust zoom.exe)
+confiável para câmera e microfone: {}	trusted for camera and microphone: {}
+MortalBow {} — quem usou câmera e microfone	MortalBow {} — who used the camera and microphone
+Sem registros (ou este sistema não é Windows).	No records (or this system is not Windows).
+EM USO AGORA	IN USE NOW
+uso: shred <arquivo>... --sim	usage: shred <file>... --sim
+Sobrescreve e apaga sem volta. Em SSD a sobrescrita não garante que o dado antigo sumiu do disco.	Overwrites and deletes for good. On an SSD, overwriting does not guarantee the old data is gone from the disk.
+triturado: {} ({} bytes)	shredded: {} ({} bytes)
+quarentena vazia	quarantine empty
+motivo: {}	reason: {}
+enviado manualmente	sent manually
+Arquivo enviado para a quarentena	File sent to quarantine
+em quarentena: {}	in quarantine: {}
+Arquivo não foi para a quarentena	File did not go to quarantine
+não restaurei: {}	could not restore: {}
+Arquivo restaurado da quarentena	File restored from quarantine
+restaurado em {}	restored to {}
+não apaguei: {}	could not delete: {}
+uso: quarantine [list] | add <arquivo>... | restore <id> [destino] | delete <id>	usage: quarantine [list] | add <file>... | restore <id> [destination] | delete <id>
+nenhum IP banido	no banned IP
+{}  até {}  ({}ª vez)	{}  until {}  (time no. {})
+IP inválido	invalid IP
+esse IP não está banido	that IP is not banned
+Banimento removido: {}	Ban removed: {}
+uso: ban [list] | ban remove <ip>	usage: ban [list] | ban remove <ip>
+NÃO FEITO: {} ({})	NOT DONE: {} ({})
+Nada para corrigir automaticamente.	Nothing to fix automatically.
+Configuração do Windows corrigida: {} de {} item(ns)	Windows settings fixed: {} of {} item(s)
+Corrigido: {} de {} item(ns)	Fixed: {} of {} item(s)
+MortalBow {} — hardening do Windows	MortalBow {} — Windows hardening
+Nota: {}/100	Score: {}/100
+Nada a corrigir.	Nothing to fix.
+não achei a pasta do usuário; informe: secrets <pasta>	could not find the user folder; give it: secrets <folder>
+MortalBow {} — segredos em texto puro em {}	MortalBow {} — plain-text secrets in {}
+Nada encontrado nos lugares conhecidos.	Nothing found in the known places.
+não achei a pasta do usuário; informe a pasta no comando	could not find the user folder; give the folder in the command
+MortalBow {} — extensões dos navegadores: {} para conferir, {} no total ({} de fábrica não listadas)	MortalBow {} — browser extensions: {} to check, {} in total ({} built-in not listed)
+Nenhuma extensão instalada por você (Chrome, Edge, Brave, Vivaldi, Opera, Firefox).	No extension installed by you (Chrome, Edge, Brave, Vivaldi, Opera, Firefox).
+uso: open-extension <navegador> <perfil> [id]	usage: open-extension <browser> <profile> [id]
+abra a página de extensões sem ser como administrador	open the extensions page without administrator rights
+este navegador não abre a página por aqui: use o menu do navegador > Extensões	this browser cannot be opened on that page from here: use the browser menu > Extensions
+MortalBow {} — DNS em uso	MortalBow {} — DNS in use
+--feed precisa de um arquivo	--feed needs a file
+uso: deps <pasta do projeto> [--feed <lista de pacotes maliciosos>]	usage: deps <project folder> [--feed <list of malicious packages>]
+MortalBow {} — dependências: {} arquivo(s) de lock/requirements, feed com {} entradas	MortalBow {} — dependencies: {} lock/requirements file(s), feed with {} entries
+(sem --feed: pacotes maliciosos conhecidos não são conferidos, só origem, scripts e versões)	(no --feed: known malicious packages are not checked, only source, scripts and versions)
+Nada encontrado.	Nothing found.
+uso: keygen <arquivo para guardar a chave PRIVADA>	usage: keygen <file to store the PRIVATE key>
+chave privada gravada em {} — guarde fora do repositório e nunca publique	private key saved to {} — keep it outside the repository and never publish it
+chave pública (coloque no arquivo update.pub e recompile):	public key (put it in the update.pub file and rebuild):
+uso: sign <arquivo da chave privada> <pacote>	usage: sign <private key file> <package>
+assinatura gravada em {}	signature saved to {}
+uso: update <pacote>   (a assinatura deve estar em <pacote>.sig)	usage: update <package>   (the signature must be in <package>.sig)
+pacote grande demais	package too large
+lista com {} linha(s) inválida(s) ou vazia	list with {} invalid line(s) or empty
+zona vazia ou com {} linha(s) inválida(s)	zone empty or with {} invalid line(s)
+Lista atualizada: {} versão {}	List updated: {} version {}
+instalado: {} versão {}	installed: {} version {}
+não copiei o programa (o serviço está rodando? rode 'mortalbow uninstall' antes): {}	could not copy the program (is the service running? run 'mortalbow uninstall' first): {}
+programa: {}	program: {}
+aviso: não revisei as remoções agendadas ({}); se desinstalou há pouco, reinicie e instale de novo	warning: could not review the scheduled removals ({}); if you uninstalled a moment ago, restart and install again
+AVISO: não consegui ajustar todas as permissões de {}. Confira antes de confiar na configuração.	WARNING: could not adjust all permissions of {}. Check before trusting the configuration.
+AVISO: a pasta de dados já existia antes da instalação. Revise config.txt e regras.txt: se não foi você que criou, apague-os e instale de novo.	WARNING: the data folder already existed before installation. Review config.txt and regras.txt: if you did not create them, delete them and install again.
+dados: {}	data: {}
+aviso: não liguei a auditoria {} (parte dos avisos pode não funcionar)	warning: could not turn on the {} audit (some alerts may not work)
+aviso: não liguei o registro da linha de comando ({}); a detecção comportamental fica limitada	warning: could not turn on command-line logging ({}); behavior detection is limited
+gerenciador de serviços: {}	service manager: {}
+não atualizei o serviço: {}	could not update the service: {}
+não criei o serviço: {}	could not create the service: {}
+MortalBow: firewall, escudo de drivers e vigia de arquivos.	MortalBow: firewall, driver shield and file watcher.
+serviço criado, mas não iniciou: {}	service created, but it did not start: {}
+MortalBow: proteção do computador	MortalBow: computer protection
+atalho criado	shortcut created
+aviso: não registrei em Aplicativos instalados ({})	warning: could not register in Installed apps ({})
+MortalBow instalado	MortalBow installed
+serviço MortalBow instalado e iniciado	MortalBow service installed and started
+a proteção já está ligada	protection is already on
+o serviço não está instalado ({}); rode o instalador	the service is not installed ({}); run the installer
+não iniciei o serviço: {}	could not start the service: {}
+proteção ligada	protection on
+o serviço só existe no Windows	the service only exists on Windows
+não removi o serviço: {}	could not remove the service: {}
+serviço removido	service removed
+filtros de firewall removidos: {}	firewall filters removed: {}
+não apaguei {}: {}	could not delete {}: {}
+dados apagados (inclusive a quarentena)	data deleted (including the quarantine)
+dados mantidos em {} (use --purge para apagar, inclusive a quarentena)	data kept in {} (use --purge to delete it, including the quarantine)
+o que estava em uso em {} some na próxima reinicialização	what was in use in {} goes away on the next restart
+pasta do programa removida: {}	program folder removed: {}
+não removi {} ({}); apague a pasta à mão	could not remove {} ({}); delete the folder by hand
+a instalação só existe no Windows	installation only exists on Windows
+Regras YARA não carregaram; seguindo sem elas	YARA rules did not load; continuing without them
+Regra de firewall não aplicada	Firewall rule not applied
+Falha ao aplicar o firewall ({})	Failed to apply the firewall ({})
+Aviso na configuração	Configuration warning
+início	start
+configuração mudou	configuration changed
+Não consegui vigiar a pasta	Could not watch the folder
+Vigia de pastas não iniciou	Folder watcher did not start
+Não li o log de segurança	Could not read the security log
+IP banido por tentativas de logon: {}	IP banned for logon attempts: {}
+Banido até {}	Banned until {}
+um programa apagou as cópias de segurança do Windows (possível ransomware)	a program deleted the Windows backup copies (possible ransomware)
+Conexão de saída bloqueada	Outgoing connection blocked
+{}:{} (protocolo {})	{}:{} (protocol {})
+isolamento automático	automatic isolation
+ISOLAMENTO ATIVADO: {}	ISOLATION ON: {}
+Toda a rede foi cortada. Investigue e depois rode: mortalbow isolate off	The whole network was cut. Investigate and then run: mortalbow isolate off
+sumiu ou foi renomeado	is missing or was renamed
+foi alterado	was changed
+Arquivo-isca {}: possível ransomware	Decoy file {}: possible ransomware
+Se não foi você: desligue o PC pelo botão agora e restaure de um backup. Para rearmar a isca: mortalbow protect add <pasta>.	If it was not you: turn the PC off with the power button now and restore from a backup. To re-arm the decoy: mortalbow protect add <folder>.
+um arquivo-isca foi alterado (possível ransomware)	a decoy file was changed (possible ransomware)
+Novo serviço de driver: {}	New driver service: {}
+Serviço de driver desativado: {}	Driver service disabled: {}
+Não carrega no próximo início. Se já estava carregado, reinicie o PC.	It will not load on the next start. If it was already loaded, restart the PC.
+Não consegui desativar o serviço {}	Could not disable the service {}
+o antivírus caiu logo após um driver suspeito	the antivirus went down right after a suspicious driver
+Muitos arquivos alterados em poucos segundos numa pasta protegida	Many files changed within a few seconds in a protected folder
+Se você não está copiando, extraindo ou sincronizando arquivos agora, pode ser ransomware.	If you are not copying, extracting or syncing files right now, it may be ransomware.
+Não consegui mover para a quarentena	Could not move to quarantine
+grande demais	too large
+MortalBow — proteção contra software malicioso	MortalBow — protection against malicious software
+VARREDURA E AUDITORIAS (não precisam de administrador)	SCANS AND AUDITS (no administrator needed)
+scan <caminho>... [--rules <pasta>] [--no-yara] [--all] [--max-size <MB>] [--json]	scan <path>... [--rules <folder>] [--no-yara] [--all] [--max-size <MB>] [--json]
+drivers [--dir <pasta>] [--json]   drivers vulneráveis e proteções do Windows	drivers [--dir <folder>] [--json]   vulnerable drivers and Windows protections
+harden [--plan|--fix]              nota de segurança do Windows; --fix corrige o que é seguro	harden [--plan|--fix]              Windows security score; --fix corrects what is safe
+secrets [pasta do usuário]         credenciais guardadas em texto puro	secrets [user folder]              credentials stored in plain text
+extensions [--json] [pasta]        extensões dos navegadores e o que elas podem ler	extensions [--json] [folder]       browser extensions and what they can read
+open-extension <nav> <perfil> [id] abre a página de extensões do navegador	open-extension <br> <profile> [id] opens the browser's extensions page
+dns [pasta do usuário]             DNS que o Windows e cada navegador usam	dns [user folder]                  DNS used by Windows and by each browser
+deps <projeto> [--feed <arquivo>]  dependências (Cargo.lock, package-lock, requirements)	deps <project> [--feed <file>]     dependencies (Cargo.lock, package-lock, requirements)
+privacy                            quem usou câmera e microfone	privacy                            who used the camera and microphone
+hash <arquivo>                     SHA-256 e Authentihash	hash <file>                        SHA-256 and Authentihash
+shred <arquivo>... --sim           sobrescreve e apaga sem volta	shred <file>... --sim              overwrites and deletes for good
+PROTEÇÃO (terminal como administrador)	PROTECTION (terminal as administrator)
+fw modo <livre|restrito>           livre: tudo sai menos o bloqueado; restrito: o contrário	fw modo <livre|restrito>           livre: everything goes out except what is blocked; restrito: the opposite
+fw permitir|bloquear <app ou ip>   fw remover <n>   fw aplicar	fw permitir|bloquear <app or ip>   fw remover <n>   fw aplicar
+fw zona ativar|desativar <nome>	fw zona ativar|desativar <name>
+isolate on|off                     corta toda a rede	isolate on|off                     cuts the whole network
+stealth on|off                     modo furtivo: recusa conexões de entrada e ping	stealth on|off                     stealth mode: refuses incoming connections and ping
+protect add|remove <pasta>         anti-ransomware: arquivo-isca + detecção de rajada	protect add|remove <folder>        anti-ransomware: decoy file + burst detection
+trust <programa>                   não avisar quando ele usar câmera/microfone	trust <program>                    do not warn when it uses the camera/microphone
+watch add|remove <pasta>           pastas vigiadas em tempo real	watch add|remove <folder>          folders watched in real time
+quarantine add <arquivo> | restore <id> [destino] | delete <id>	quarantine add <file> | restore <id> [destination] | delete <id>
+set <chave> <valor>                ex.: set quarentena_automatica sim	set <key> <value>                  e.g. set quarentena_automatica sim
+update <pacote>                    instala lista assinada (<pacote>.sig ao lado)	update <package>                   installs a signed list (<package>.sig next to it)
+keygen <arquivo> · sign <chave> <pacote> · service-run --foreground · version	keygen <file> · sign <key> <package> · service-run --foreground · version
+SAÍDA: 0 = nada relevante · 1 = achado MÉDIO ou maior · 2 = erro	EXIT CODE: 0 = nothing relevant · 1 = MEDIUM finding or higher · 2 = error
+erro: {}	error: {}
+--rules precisa de uma pasta	--rules needs a folder
+--max-size precisa de um número de MB maior que zero	--max-size needs a number of MB greater than zero
+opção desconhecida: {}	unknown option: {}
+informe ao menos um caminho. Ex.: mortalbow scan C:\\Users\\voce\\Downloads	give at least one path. E.g. mortalbow scan C:\\Users\\you\\Downloads
+regras YARA: {}	YARA rules: {}
+MortalBow {} — base: {} hashes de driver, {} de malware, {} regras YARA	MortalBow {} — database: {} driver hashes, {} malware hashes, {} YARA rules
+{} arquivos analisados...	{} files analyzed...
+não li {}: {}	could not read {}: {}
+({} arquivos já conhecidos como limpos pularam a análise pesada)	({} files already known as clean skipped the heavy analysis)
+{} arquivos · {} com achado · {} pulados · {} erros de leitura{}	{} files · {} with findings · {} skipped · {} read errors{}
+· INTERROMPIDO no limite de arquivos	· STOPPED at the file limit
+--dir precisa de uma pasta	--dir needs a folder
+MortalBow {} — escudo de drivers (base: {} hashes)	MortalBow {} — driver shield (database: {} hashes)
+{} serviços de driver · {} arquivos conferidos · {} não lidos	{} driver services · {} files checked · {} not read
+informe o arquivo	give the file
+authentihash  (não é executável PE)	authentihash  (not a PE executable)
+arquivo grande demais (limite 512 MB) ou não é arquivo comum	file too large (512 MB limit) or not a regular file
+comando desconhecido: {}	unknown command: {}
+indisponível	unavailable
+MortalBow em primeiro plano. Dados: {}	MortalBow in the foreground. Data: {}
+O serviço MortalBow parou com erro	The MortalBow service stopped with an error
+Serviço MortalBow iniciado	MortalBow service started
+Serviço MortalBow parado	MortalBow service stopped
+As regras de firewall continuam valendo.	The firewall rules remain in effect.
+não iniciei como serviço: {}. Este comando é para o Windows chamar; use 'mortalbow install'.	could not start as a service: {}. This command is for Windows to call; use 'mortalbow install'.
+serviço só existe no Windows; use 'mortalbow service-run --foreground' para testar o laço	the service only exists on Windows; use 'mortalbow service-run --foreground' to test the loop
+não consegui abrir a chave de serviços: {}	could not open the services key: {}
+a auditoria do sistema só funciona no Windows. Em outros sistemas use: mortalbow drivers --dir <pasta com .sys>	the system audit only works on Windows. On other systems use: mortalbow drivers --dir <folder with .sys>
+a auditoria de hardening só funciona no Windows	the hardening audit only works on Windows
+nome de serviço inválido	invalid service name
+não abri o serviço para escrita: {}	could not open the service for writing: {}
+não gravei Start=4: {}	could not write Start=4: {}
+nome de rede inválido	invalid network name
+a correção só funciona no Windows	the fix only works on Windows
+este sistema não é Windows	this system is not Windows
+firewall: {} filtros ativos ({} novos, {} removidos)	firewall: {} active filters ({} new, {} removed)
+não aplicado — {}	not applied — {}
+firewall: plano com {} filtros (não aplicado: este sistema não é Windows)	firewall: plan with {} filters (not applied: this system is not Windows)
+não achei o {} instalado	could not find {} installed
+não abri o navegador: {}	could not open the browser: {}
+abriria: {} {}	would open: {} {}
+pai: {}	parent: {}
+Documento abriu um interpretador de comandos	A document opened a command interpreter
+É o padrão de macro maliciosa. Se você acabou de abrir um anexo, desconecte a rede e passe uma varredura.	This is the pattern of a malicious macro. If you just opened an attachment, disconnect the network and run a scan.
+Apagando cópias de segurança do Windows (passo típico de ransomware)	Deleting Windows backup copies (a typical ransomware step)
+Se não foi você: corte a rede agora (mortalbow isolate on) e desligue o PC pelo botão se os arquivos começarem a mudar.	If it was not you: cut the network now (mortalbow isolate on) and turn the PC off with the power button if files start changing.
+PowerShell com comando escondido	PowerShell with a hidden command
+Uso normal raramente esconde a janela e codifica o comando ao mesmo tempo. Investigue o processo pai.	Normal use rarely hides the window and encodes the command at the same time. Investigate the parent process.
+Tentativa de desligar ou cegar a proteção	Attempt to turn off or blind the protection
+Se não foi você, trate como invasão em andamento: corte a rede e confira o Defender e o firewall.	If it was not you, treat it as an intrusion in progress: cut the network and check Defender and the firewall.
+Ferramenta do Windows usada para baixar ou executar código	Windows tool used to download or run code
+Técnica comum para burlar antivírus. Investigue de onde veio o comando.	A common technique to get around antivirus. Investigate where the command came from.
+Programa minerando criptomoeda	Program mining cryptocurrency
+Se não foi você que instalou, encerre o processo e remova o arquivo.	If you did not install it, end the process and remove the file.
+Registro manual de driver de kernel	Manual registration of a kernel driver
+Instalador legítimo raramente faz isso pela linha de comando. Veja também o alerta do escudo de drivers.	A legitimate installer rarely does this from the command line. See also the driver shield alert.
+aponta para pasta temporária, de downloads ou pública	points to a temporary, downloads or public folder
+usa técnica de comando escondido ou de download	uses a hidden-command or download technique
+inicia um script com o Windows	starts a script with Windows
+Inicialização automática suspeita: {}	Suspicious automatic startup: {}
+Motivo: {}.	Reason: {}.
+Se não reconhece, desative em Gerenciador de Tarefas > Inicializar e investigue o arquivo.	If you do not recognize it, disable it in Task Manager > Startup and investigate the file.
+Para remover: abra a página de extensões do navegador, ache esta extensão e clique em Remover.	To remove it: open the browser's extensions page, find this extension and click Remove.
+veio de fora da loja oficial e pode ler todos os sites	came from outside the official store and can read every site
+Extensão de fora da loja não passa pela revisão do navegador. Se não foi você que instalou, remova. {}	An extension from outside the store is not reviewed by the browser. If you did not install it, remove it. {}
+veio de fora da loja oficial	came from outside the official store
+carteira de criptomoedas	cryptocurrency wallet
+Confirme que é a oficial: abra a extensão a partir do site do projeto e compare o endereço da loja. Deixe no mesmo perfil só as carteiras.	Confirm it is the official one: open the extension from the project's website and compare the store address. Keep only the wallets in the same profile.
+VPN ou proxy: controla por onde a navegação passa	VPN or proxy: controls where your browsing goes through
+Com ela ligada, os sites e o DNS deste navegador passam pelo servidor da extensão, e bloqueios feitos no DNS do Windows deixam de valer ali. Mantenha só se você usa. {}	With it on, the sites and the DNS of this browser go through the extension's server, and blocks made in the Windows DNS stop applying there. Keep it only if you use it. {}
+bloqueador de anúncios: lê todos os sites para funcionar	ad blocker: reads every site in order to work
+É o esperado para esse tipo. Um bloqueador só já basta; dois fazem o mesmo trabalho. {}	That is expected for this type. One blocker is enough; two do the same job. {}
+pode ler e alterar todos os sites que você abre	can read and change every site you open
+Mantenha só se você reconhece e usa. {}	Keep it only if you recognize it and use it. {}
+acesso limitado	limited access
+versão {} · id {}	version {} · id {}
+Permissões sensíveis: {}	Sensitive permissions: {}
+Carteira cripto junto de outras extensões	Crypto wallet alongside other extensions
+{} divide o perfil com {} extensão(ões) que leem todos os sites	{} shares the profile with {} extension(s) that read every site
+Carteiras: {}	Wallets: {}
+Também leem todos os sites neste perfil: {}	Also read every site in this profile: {}
+Uma extensão que lê todos os sites consegue alterar o que uma página de cripto mostra, inclusive um endereço de destino. Remova as outras deste perfil, ou crie um perfil só para as carteiras.	An extension that reads every site can change what a crypto page shows, including a destination address. Remove the others from this profile, or create a profile just for the wallets.
+Quad9 (bloqueia sites maliciosos)	Quad9 (blocks malicious sites)
+roteador ou rede local	router or local network
+provedor não reconhecido	unrecognized provider
+DNS do Windows: não consegui ler	Windows DNS: could not read it
+Sem essa informação, só dá para conferir os navegadores.	Without this information, only the browsers can be checked.
+DNS que o Windows usa	DNS used by Windows
+O Windows pergunta ao roteador; quem responde de verdade é o DNS configurado no roteador.	Windows asks the router; the real answer comes from the DNS configured in the router.
+DNS criptografado ligado no Windows	Encrypted DNS is on in Windows
+As consultas de DNS do Windows saem sem criptografia	Windows DNS queries go out unencrypted
+O provedor de internet e quem estiver na mesma rede conseguem ver e alterar os endereços consultados.	The internet provider and anyone on the same network can see and change the addresses looked up.
+Opcional: em Configurações > Rede e Internet > (sua rede) > Servidor DNS, escolha Manual, um servidor como 9.9.9.9 e 'DNS sobre HTTPS: Ativado'.	Optional: in Settings > Network & internet > (your network) > DNS server, choose Manual, a server such as 9.9.9.9 and 'DNS over HTTPS: On'.
+{} (perfil {})	{} (profile {})
+{}: usa o DNS do Windows	{}: uses the Windows DNS
+{}: DNS seguro desligado, usa o DNS do Windows	{}: secure DNS off, uses the Windows DNS
+{}: usa {}, o mesmo do Windows	{}: uses {}, the same as Windows
+{}: usa DNS próprio ({}) e ignora o do Windows e do roteador	{}: uses its own DNS ({}) and ignores the Windows and router DNS
+Bloqueios de sites feitos no DNS do roteador ou do Windows não valem neste navegador.	Site blocks made in the router or Windows DNS do not apply in this browser.
+Nas configurações de privacidade e segurança do navegador, mude o DNS seguro para o padrão do sistema, ou escolha o mesmo provedor do roteador.	In the browser's privacy and security settings, change secure DNS to the system default, or choose the same provider as the router.
+linha {}: falta '='	line {}: missing '='
+linha {}: valor inválido para '{}'	line {}: invalid value for '{}'
+linha {}: chave desconhecida '{}'	line {}: unknown key '{}'
+Pacote malicioso conhecido: {} {} ({})	Known malicious package: {} {} ({})
+Não instale. Se já instalou: trate a máquina como comprometida, troque senhas e tokens, e remova o pacote.	Do not install it. If you already did: treat the machine as compromised, change passwords and tokens, and remove the package.
+{} {} vem de fora do crates.io	{} {} comes from outside crates.io
+Confirme que essa origem é de confiança e está fixada por commit.	Confirm that this source is trusted and pinned by commit.
+package-lock.json ilegível	package-lock.json unreadable
+{} {} não vem do registro oficial do npm	{} {} does not come from the official npm registry
+Pode ser registro privado legítimo ou sequestro de dependência. Confirme a origem.	It may be a legitimate private registry or a dependency hijack. Confirm the source.
+{} pacote(s) executam script na instalação	{} package(s) run a script on installation
+Script de instalação é o caminho mais usado por pacote malicioso. Instale com 'npm ci --ignore-scripts' e rode só os scripts que você conhece.	An install script is the route most used by malicious packages. Install with 'npm ci --ignore-scripts' and run only the scripts you know.
+requirements usa índice que não é o PyPI oficial	requirements uses an index that is not the official PyPI
+Com dois índices, o pip pode pegar um pacote de mesmo nome do índice errado (confusão de dependência).	With two indexes, pip may take a package with the same name from the wrong index (dependency confusion).
+Dependência Python instalada direto de URL	Python dependency installed straight from a URL
+Fixe por commit ou hash.	Pin it by commit or hash.
+{} dependência(s) Python sem versão fixa	{} Python dependency(ies) without a pinned version
+Fixe com '==' (ou use lockfile com hashes): sem isso, a próxima instalação pode trazer uma versão comprometida.	Pin with '==' (or use a lockfile with hashes): without it, the next install may bring a compromised version.
+inicia no boot	starts at boot
+inicia com o sistema	starts with the system
+automático	automatic
+sob demanda	on demand
+início desconhecido	unknown start
+em pasta de usuário/temporária	in a user/temporary folder
+em ProgramData	in ProgramData
+fora das pastas do sistema	outside the system folders
+em Arquivos de Programas	in Program Files
+com caminho de dispositivo (não resolvido)	with a device path (not resolved)
+Serviço de driver '{}' {}	Driver service '{}' {}
+Driver legítimo quase sempre fica em System32\\drivers. Se você não reconhece, desative o serviço (sc config <nome> start= disabled) e investigue o arquivo.	A legitimate driver almost always lives in System32\\drivers. If you do not recognize it, disable the service (sc config <name> start= disabled) and investigate the file.
+vulnerável	vulnerable
+Casou pelo Authentihash (hash do código assinado): é o mesmo driver da lista, mesmo que o SHA-256 do arquivo inteiro seja outro.	Matched by Authentihash (hash of the signed code): it is the same driver from the list, even if the SHA-256 of the whole file is different.
+Registrado como serviço de driver: {}	Registered as a driver service: {}
+Driver {} conhecido: {}	Known {} driver: {}
+Se não faz parte de um programa que você usa, desative o serviço e remova o arquivo. Se faz, atualize o programa: o fabricante costuma ter versão corrigida.	If it is not part of a program you use, disable the service and remove the file. If it is, update the program: the maker usually has a fixed version.
+Integridade de Memória (HVCI) não está ligada	Memory Integrity (HVCI) is not on
+É a principal barreira contra driver vulnerável: com ela ligada, o Windows aplica a lista de bloqueio de drivers no kernel.	It is the main barrier against vulnerable drivers: with it on, Windows enforces the driver blocklist in the kernel.
+Segurança do Windows > Segurança do dispositivo > Isolamento de núcleo > Integridade da memória: Ativado. Reinicie.	Windows Security > Device security > Core isolation > Memory integrity: On. Restart.
+Lista de drivers vulneráveis da Microsoft está desligada	Microsoft's vulnerable driver blocklist is off
+Segurança do Windows > Segurança do dispositivo > Isolamento de núcleo > Lista de bloqueio de drivers vulneráveis da Microsoft: Ativado.	Windows Security > Device security > Core isolation > Microsoft Vulnerable Driver Blocklist: On.
+Lista de drivers vulneráveis: sem valor no registro	Vulnerable driver blocklist: no value in the registry
+No Windows 11 22H2 ou mais novo o padrão é ligada. Confira no app Segurança do Windows.	On Windows 11 22H2 or newer the default is on. Check in the Windows Security app.
+Secure Boot está desligado	Secure Boot is off
+Sem ele, um bootkit pode carregar antes do Windows e desligar as outras proteções.	Without it, a bootkit can load before Windows and turn off the other protections.
+Ligue o Secure Boot na configuração UEFI da placa-mãe.	Turn on Secure Boot in the motherboard's UEFI setup.
+Não foi possível ler o estado do Secure Boot	Could not read the Secure Boot state
+PC em modo BIOS legado não tem Secure Boot.	A PC in legacy BIOS mode has no Secure Boot.
+UAC está desligado	UAC is off
+Todo programa já roda como administrador, que é exatamente o que um ataque por driver precisa.	Every program already runs as administrator, which is exactly what a driver attack needs.
+Painel de Controle > Contas de Usuário > Alterar configurações de Controle de Conta de Usuário.	Control Panel > User Accounts > Change User Account Control settings.
+UAC eleva sem perguntar	UAC elevates without asking
+ConsentPromptBehaviorAdmin = 0: qualquer programa vira administrador em silêncio.	ConsentPromptBehaviorAdmin = 0: any program becomes administrator silently.
+Suba o controle do UAC para 'Sempre notificar'.	Raise the UAC control to 'Always notify'.
+UAC no nível padrão	UAC at the default level
+No padrão, alguns binários do Windows elevam sem aviso, o que permite técnicas conhecidas de contorno.	At the default, some Windows binaries elevate without warning, which allows known bypass techniques.
+Opcional: suba para 'Sempre notificar'.	Optional: raise it to 'Always notify'.
+Ameaça: {}	Threat: {}
+Onde: {}	Where: {}
+E mais {} arquivo(s).	And {} more file(s).
+Este é o arquivo de teste padrão dos antivírus. Não é um vírus de verdade.	This is the standard antivirus test file. It is not a real virus.
+Abra a Segurança do Windows > Proteção contra vírus e ameaças > Histórico de proteção	Open Windows Security > Virus & threat protection > Protection history
+O que fazer: {} e confirme a ação recomendada.	What to do: {} and confirm the recommended action.
+O Windows Defender encontrou uma ameaça	Windows Defender found a threat
+Ação do Windows: {}	Windows action: {}
+O Windows já cuidou disso. Nada a fazer.	Windows already took care of it. Nothing to do.
+O Windows Defender tratou uma ameaça	Windows Defender handled a threat
+Erro: {}	Error: {}
+O que fazer: {} e tente a ação de novo.	What to do: {} and try the action again.
+O Windows Defender não conseguiu remover uma ameaça	Windows Defender could not remove a threat
+Ligar o Controle de Conta de Usuário (vale após reiniciar)	Turn on User Account Control (takes effect after restarting)
+Voltar o aviso do Windows a perguntar antes de dar permissão de administrador	Make Windows ask again before giving administrator permission
+Ligar a lista de drivers vulneráveis da Microsoft	Turn on Microsoft's vulnerable driver blocklist
+Remover a política que desliga o Microsoft Defender	Remove the policy that turns off Microsoft Defender
+Remover a política que desliga a proteção em tempo real do Defender	Remove the policy that turns off Defender real-time protection
+Ligar o Firewall do Windows em todos os perfis	Turn on Windows Firewall in every profile
+Exigir autenticação em nível de rede na Área de Trabalho Remota	Require network-level authentication for Remote Desktop
+Desligar o protocolo antigo SMBv1	Turn off the old SMBv1 protocol
+Parar de guardar senhas em texto puro na memória (WDigest)	Stop keeping plain-text passwords in memory (WDigest)
+Ligar o SmartScreen para programas baixados	Turn on SmartScreen for downloaded programs
+Religar as atualizações automáticas do Windows	Turn Windows automatic updates back on
+Mostrar as extensões dos arquivos no Explorador	Show file extensions in File Explorer
+Parar de conectar sozinho à rede Wi-Fi sem proteção "{}"	Stop connecting automatically to the unprotected Wi-Fi network "{}"
+Microsoft Defender desligado por política	Microsoft Defender turned off by policy
+Uma política de registro desativa o antivírus. Malware costuma criar essa chave.	A registry policy disables the antivirus. Malware often creates this key.
+Remova a política DisableAntiSpyware (HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender) se não foi você que colocou.	Remove the DisableAntiSpyware policy (HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender) if you did not put it there.
+Proteção em tempo real do Defender desligada	Defender real-time protection is off
+Segurança do Windows > Proteção contra vírus e ameaças > Gerenciar configurações > Proteção em tempo real.	Windows Security > Virus & threat protection > Manage settings > Real-time protection.
+domínio	domain
+público	public
+Firewall do Windows desligado no perfil {}	Windows Firewall is off in the {} profile
+Segurança do Windows > Firewall e proteção de rede: ative o perfil.	Windows Security > Firewall & network protection: turn the profile on.
+Área de Trabalho Remota ligada sem autenticação em nível de rede	Remote Desktop is on without network-level authentication
+Qualquer um na rede chega à tela de logon e pode tentar senhas.	Anyone on the network reaches the logon screen and can try passwords.
+Configurações > Sistema > Área de Trabalho Remota: exija NLA, ou desligue se não usa.	Settings > System > Remote Desktop: require NLA, or turn it off if you do not use it.
+Área de Trabalho Remota está ligada	Remote Desktop is on
+É o alvo nº 1 de força bruta. O anti força-bruta do MortalBow cobre, mas o melhor é não expor.	It is the no. 1 brute-force target. MortalBow's anti brute-force covers it, but it is best not to expose it.
+Desligue se não usa; se usa, nunca abra a porta 3389 no roteador.	Turn it off if you do not use it; if you do, never open port 3389 on the router.
+SMBv1 está ligado	SMBv1 is on
+Protocolo antigo, usado por worms como o WannaCry.	An old protocol, used by worms such as WannaCry.
+Recursos do Windows: desmarque 'Suporte para Compartilhamento de Arquivos SMB 1.0/CIFS'.	Windows Features: untick 'SMB 1.0/CIFS File Sharing Support'.
+Logon automático com senha gravada no registro	Automatic logon with the password stored in the registry
+A senha fica em texto puro em Winlogon\\DefaultPassword.	The password sits in plain text in Winlogon\\DefaultPassword.
+Execute 'netplwiz' e volte a exigir senha; apague o valor DefaultPassword.	Run 'netplwiz' and require a password again; delete the DefaultPassword value.
+WDigest guarda senhas em texto puro na memória	WDigest keeps plain-text passwords in memory
+Facilita roubo de credenciais com ferramentas como Mimikatz.	It makes credential theft easier with tools such as Mimikatz.
+Defina UseLogonCredential = 0 em HKLM\\SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest.	Set UseLogonCredential = 0 in HKLM\\SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest.
+Proteção da LSA não está ligada	LSA protection is not on
+Com ela, programas comuns não leem as credenciais na memória do sistema.	With it, ordinary programs cannot read the credentials in system memory.
+Segurança do Windows > Segurança do dispositivo > Isolamento de núcleo > Proteção da autoridade de segurança local.	Windows Security > Device security > Core isolation > Local Security Authority protection.
+SmartScreen desligado	SmartScreen is off
+Ele avisa antes de abrir programa baixado desconhecido.	It warns before opening an unknown downloaded program.
+Segurança do Windows > Controle de aplicativos e do navegador > Proteção baseada em reputação.	Windows Security > App & browser control > Reputation-based protection.
+O Explorer esconde as extensões dos arquivos	Explorer hides file extensions
+É o que faz 'fatura.pdf.exe' parecer um PDF.	That is what makes 'invoice.pdf.exe' look like a PDF.
+Explorador de Arquivos > Exibir > Mostrar > Extensões de nomes de arquivos.	File Explorer > View > Show > File name extensions.
+Windows Script Host ligado	Windows Script Host is on
+Arquivos .js/.vbs recebidos por e-mail executam com dois cliques.	.js/.vbs files received by e-mail run with a double click.
+Se você não usa scripts .vbs/.js: defina Enabled = 0 em HKLM\\SOFTWARE\\Microsoft\\Windows Script Host\\Settings.	If you do not use .vbs/.js scripts: set Enabled = 0 in HKLM\\SOFTWARE\\Microsoft\\Windows Script Host\\Settings.
+Acesso controlado a pastas está desligado	Controlled folder access is off
+É a proteção do Windows que impede programa desconhecido de alterar Documentos, Imagens etc. É o bloqueio de ransomware que o MortalBow, sem driver, não consegue fazer.	It is the Windows protection that stops an unknown program from changing Documents, Pictures etc. It is the ransomware block that MortalBow, with no driver, cannot do.
+Segurança do Windows > Proteção contra vírus e ameaças > Proteção contra ransomware > Acesso a pastas controlado. Programas legítimos bloqueados podem ser liberados ali.	Windows Security > Virus & threat protection > Ransomware protection > Controlled folder access. Legitimate programs that get blocked can be allowed there.
+Atualizações automáticas do Windows desligadas	Windows automatic updates are off
+Falhas já corrigidas pela Microsoft continuam abertas neste PC.	Flaws already fixed by Microsoft remain open on this PC.
+Configurações > Windows Update: reative. Se foi uma política ou ferramenta de 'otimização', desfaça.	Settings > Windows Update: turn it back on. If it was a policy or an 'optimization' tool, undo it.
+Há atualizações esperando o PC reiniciar	There are updates waiting for the PC to restart
+A correção só passa a valer depois de reiniciar.	The fix only takes effect after restarting.
+Reinicie o computador.	Restart the computer.
+Rede Wi-Fi salva sem proteção: {}	Saved Wi-Fi network without protection: {}
+O PC se conecta sozinho a qualquer rede com esse nome, inclusive uma falsa criada por um atacante.	The PC connects by itself to any network with this name, including a fake one set up by an attacker.
+Configurações > Rede e Internet > Wi-Fi > Gerenciar redes conhecidas: esqueça esta rede.	Settings > Network & internet > Wi-Fi > Manage known networks: forget this network.
+executável Windows (PE)	Windows executable (PE)
+executável Linux (ELF)	Linux executable (ELF)
+executável macOS (Mach-O)	macOS executable (Mach-O)
+atalho do Windows (LNK)	Windows shortcut (LNK)
+documento OLE/instalador MSI	OLE document/MSI installer
+arquivo ZIP	ZIP archive
+arquivo RAR	RAR archive
+arquivo 7z	7z archive
+arquivo gzip	gzip archive
+imagem PNG	PNG image
+imagem JPEG	JPEG image
+imagem GIF	GIF image
+Nome de arquivo com caractere que inverte o texto	File name with a character that reverses the text
+Truque usado para um .exe aparecer como .pdf ou .jpg no Explorer.	A trick used to make an .exe show up as .pdf or .jpg in Explorer.
+Não abra. Apague ou envie para quarentena.	Do not open it. Delete it or send it to quarantine.
+Arquivo .{} que na verdade é {}	.{} file that is actually {}
+A extensão diz que é inofensivo, mas o conteúdo executa código.	The extension says it is harmless, but the content runs code.
+Extensão dupla: .{}.{}	Double extension: .{}.{}
+Com 'ocultar extensões' ligado no Windows, este arquivo aparece como se fosse só o primeiro tipo.	With 'hide extensions' on in Windows, this file shows up as if it were only the first type.
+Confirme a origem antes de abrir.	Confirm where it came from before opening.
+Nome com muitos espaços antes da extensão executável	Name with many spaces before the executable extension
+câmera	camera
+App da Loja usou {}	A Store app used the {}
+Programa usou {}	A program used the {}
+Se você confia neste programa: mortalbow trust <trecho do caminho>. Se não reconhece, feche-o e investigue.	If you trust this program: mortalbow trust <part of the path>. If you do not recognize it, close it and investigate.
+não é um arquivo de quarentena	not a quarantine file
+cabeçalho incompleto	incomplete header
+cabeçalho inválido	invalid header
+cabeçalho sem hash válido	header without a valid hash
+conteúdo corrompido (hash não confere)	corrupted content (hash does not match)
+id inválido	invalid id
+é um link, não um arquivo	it is a link, not a file
+não é arquivo comum ou passa de 512 MB	not a regular file or larger than 512 MB
+o arquivo mudou depois da análise; nada foi movido	the file changed after the analysis; nothing was moved
+destino sem pasta	destination without a folder
+a pasta de destino é um atalho ou junção para outro lugar; restaure indicando outra pasta	the destination folder is a shortcut or junction to somewhere else; restore to another folder
+a pasta de destino mudou durante a restauração; nada foi restaurado	the destination folder changed during the restore; nothing was restored
+Arquivo de teste de antivírus	Antivirus test file
+Malware conhecido	Known malware
+Apague ou envie para quarentena.	Delete it or send it to quarantine.
+YARA não concluiu neste arquivo	YARA did not finish on this file
+não é arquivo comum	not a regular file
+maior que o limite; não analisado	larger than the limit; not analyzed
+arquivo cresceu durante a leitura; não analisado	the file grew while being read; not analyzed
+Malware conhecido: {}	Known malware: {}
+Driver vulnerável conhecido: {}	Known vulnerable driver: {}
+arquivo grande: só nome, tipo e hash	large file: name, type and hash only
+Chave SSH privada sem senha	Private SSH key without a passphrase
+Proteja com senha: ssh-keygen -p -f <arquivo>. Qualquer programa rodando como você consegue copiar esta chave.	Protect it with a passphrase: ssh-keygen -p -f <file>. Any program running as you can copy this key.
+Credencial da AWS em texto puro	AWS credential in plain text
+Use 'aws sso login' ou um cofre de credenciais em vez de chave fixa no arquivo.	Use 'aws sso login' or a credential vault instead of a fixed key in the file.
+Senha/token do Git em texto puro	Git password/token in plain text
+Troque para o Git Credential Manager: git config --global credential.helper manager.	Switch to Git Credential Manager: git config --global credential.helper manager.
+Token do npm em texto puro	npm token in plain text
+Revogue o token no npmjs.com e use 'npm login' só quando for publicar.	Revoke the token at npmjs.com and use 'npm login' only when you are going to publish.
+Senha/token do PyPI em texto puro	PyPI password/token in plain text
+Use token com escopo de um projeto só, ou o cofre do sistema (keyring).	Use a token scoped to a single project, or the system vault (keyring).
+Senhas em texto puro no .netrc	Plain-text passwords in .netrc
+Remova as entradas que não usa; prefira tokens com validade.	Remove the entries you do not use; prefer tokens that expire.
+Senhas em texto puro no _netrc	Plain-text passwords in _netrc
+Login do Docker guardado no arquivo de configuração	Docker login stored in the configuration file
+Configure um credential helper (credsStore) para tirar o login do arquivo.	Set up a credential helper (credsStore) to take the login out of the file.
+só arquivos comuns (não pasta nem link)	regular files only (not a folder or link)
+sem fonte de aleatoriedade: {}	no source of randomness: {}
+regras.txt: linhas inválidas ignoradas: {}	regras.txt: invalid lines ignored: {}
+zona {}: {} linha(s) que não são endereço IP foram ignoradas	zone {}: {} line(s) that are not an IP address were ignored
+este binário foi compilado sem YARA	this binary was built without YARA
+pacote não é texto UTF-8	package is not UTF-8 text
+pacote sem cabeçalho	package without a header
+tipo de lista inválido	invalid list type
+versão inválida	invalid version
+chave pública inválida ou não configurada	public key invalid or not configured
+assinatura mal formada	malformed signature
+chave pública inválida	invalid public key
+assinatura não confere	signature does not match
+versão {} não é mais nova que a instalada ({})	version {} is not newer than the installed one ({})
+chave privada inválida	invalid private key
+{}: não é arquivo comum ou passa de 8 MB	{}: not a regular file or larger than 8 MB
+{}: nenhum arquivo .yar/.yara	{}: no .yar/.yara file
+Regra YARA: {}	YARA rule: {}
+Parando a versão anterior...	Stopping the previous version...
+a versão anterior não parou a tempo; reinicie o computador e tente de novo	the previous version did not stop in time; restart the computer and try again
+não gravei {} ({}). Se a janela do MortalBow estiver aberta, feche-a e tente de novo.	could not write {} ({}). If the MortalBow window is open, close it and try again.
+{} não ficou igual ao original depois de gravado	{} did not match the original after being written
+este instalador foi montado sem os programas dentro. Gere de novo com build-instalador.bat	this installer was built without the programs inside. Build it again with build-instalador.bat
+Fechando o MortalBow que estava aberto...	Closing the MortalBow that was open...
+Copiando os programas para {}...	Copying the programs to {}...
+o programa principal	the main program
+a interface	the interface
+Ligando a proteção...	Turning the protection on...
+não consegui rodar o programa instalado: {}	could not run the installed program: {}
+a instalação não terminou. Veja as mensagens acima.	the installation did not finish. See the messages above.
+o MortalBow só é instalado no Windows	MortalBow can only be installed on Windows
+Atualizar o MortalBow	Update MortalBow
+Já existe uma versão instalada. Suas configurações e a quarentena serão mantidas.	A version is already installed. Your settings and the quarantine will be kept.
+Instalar o MortalBow	Install MortalBow
+Proteção para o seu computador: vigia arquivos, bloqueia ameaças da internet e avisa quando algo estranho acontece.	Protection for your computer: it watches files, blocks threats from the internet and warns you when something strange happens.
+Instalando	Installing
+Leva menos de um minuto. Não feche esta janela.	It takes less than a minute. Do not close this window.
+Pronto! Você está protegido	Done! You are protected
+O MortalBow já está vigiando este computador e liga sozinho junto com o Windows.	MortalBow is already watching this computer and starts by itself with Windows.
+A instalação não terminou	The installation did not finish
+Veja abaixo o que aconteceu. Você pode tentar de novo.	See below what happened. You can try again.
+versão {}	version {}
+Fechar	Close
+Fica em Arquivos de Programas	Lives in Program Files
+Pasta que só o administrador altera.	A folder only the administrator can change.
+Liga sozinho com o Windows	Starts by itself with Windows
+A proteção começa junto com o computador.	The protection starts along with the computer.
+Nada é enviado para a internet	Nothing is sent to the internet
+O MortalBow funciona só no seu computador.	MortalBow works only on your computer.
+Atalho na área de trabalho	Desktop shortcut
+O atalho no Menu Iniciar é sempre criado.	The Start Menu shortcut is always created.
+Atualizar	Update
+Instalar	Install
+Cancelar	Cancel
+Começando...	Starting...
+Detalhes da instalação	Installation details
+Abrir o MortalBow	Open MortalBow
+Tentar de novo	Try again
+O Windows não deu permissão de administrador. Clique com o botão direito no instalador e escolha "Executar como administrador".	Windows did not give administrator permission. Right-click the installer and choose "Run as administrator".
+Para instalar é preciso permitir quando o Windows perguntar. Abra o instalador de novo e clique em "Sim".	To install, you need to allow it when Windows asks. Open the installer again and click "Yes".
+não achei o programa mortalbow.exe ao lado da interface	could not find the mortalbow.exe program next to the interface
+não achei mortalbow.exe ao lado da interface	could not find mortalbow.exe next to the interface
+falhou: {}	failed: {}
+Perigo	Danger
+Importante	Important
+Atenção	Attention
+Aviso	Warning
+Informação	Information
+agora há pouco	just now
+há {} min	{} min ago
+há {} h	{} h ago
+há {} dias	{} days ago
+menos de 1 min	less than 1 min
+Não achei o programa mortalbow.exe ao lado da interface. Reinstale o MortalBow.	Could not find the mortalbow.exe program next to the interface. Reinstall MortalBow.
+Não consegui iniciar a verificação: {}	Could not start the scan: {}
+A verificação parou antes de terminar. Tente de novo.	The scan stopped before finishing. Try again.
+Computador inteiro	Whole computer
+Pedido enviado. Se o Windows perguntar, confirme.	Request sent. If Windows asks, confirm.
+Não foi feito: {}	Not done: {}
+Não instalado	Not installed
+O MortalBow não está instalado por completo	MortalBow is not fully installed
+A proteção em tempo real não existe neste computador. Abra o instalador de novo.	Real-time protection does not exist on this computer. Open the installer again.
+Desligado	Off
+A proteção está desligada	Protection is off
+Ninguém está vigiando o computador agora. Os bloqueios da internet continuam valendo.	Nobody is watching the computer right now. The internet blocks remain in effect.
+Ligar a proteção	Turn protection on
+Internet cortada	Internet cut
+A internet está cortada	The internet is cut
+Toda a rede deste computador foi cortada. Nada entra nem sai.	The whole network of this computer was cut. Nothing comes in or goes out.
+Religar a internet	Reconnect the internet
+1 alerta precisa da sua atenção	1 alert needs your attention
+{} alertas precisam da sua atenção	{} alerts need your attention
+Clique em um alerta ao lado para ver o que foi encontrado e o que fazer.	Click an alert on the side to see what was found and what to do.
+Protegido	Protected
+Você está protegido	You are protected
+O MortalBow está vigiando o computador. Nenhum problema encontrado.	MortalBow is watching the computer. No problem found.
+Resolver agora	Fix now
+Verificar o computador agora	Scan the computer now
+Verificação rápida	Quick scan
+Tempo real	Real time
+Ligada	On
+Desligada	Off
+Bloqueando	Blocking
+Sem pasta	No folder
+Vigiando	Watching
+Parado	Stopped
+Protegendo	Protecting
+Sua proteção	Your protection
+Ajustar	Adjust
+Ações rápidas	Quick actions
+Verificar	Scan
+Documentos	Documents
+Wi-Fi público	Public Wi-Fi
+Quarentena	Quarantine
+Histórico	History
+Religar rede	Reconnect
+Cortar rede	Cut network
+Meus documentos	My documents
+Atividade recente	Recent activity
+Precisa da sua atenção	Needs your attention
+Ver tudo	See all
+Já vi	Seen
+Tudo tranquilo	All quiet
+Nenhum alerta até agora.	No alerts so far.
+Não achei essas pastas neste computador.	Could not find those folders on this computer.
+{} em {} disco(s) · cerca de {}	{} on {} disk(s) · about {}
+Todos os discos. Pode levar mais de uma hora.	All disks. It may take more than an hour.
+Arquivos baixados e área de trabalho. Poucos minutos.	Downloaded files and desktop. A few minutes.
+Documentos, imagens e vídeos.	Documents, pictures and videos.
+O que verificar	What to scan
+Outra pasta	Another folder
+Escolha uma pasta específica.	Choose a specific folder.
+pasta escolhida	chosen folder
+Essa pasta não existe. Confira o caminho.	That folder does not exist. Check the path.
+Você pode continuar usando o computador durante a verificação.	You can keep using the computer during the scan.
+Resultado	Result
+MortalBow {} — resultado da verificação: {} item(ns)	MortalBow {} — scan result: {} item(s)
+Copiar	Copy
+Resultado copiado. Cole onde quiser com Ctrl+V.	Result copied. Paste it anywhere with Ctrl+V.
+Salvar	Save
+Salvo em {}	Saved to {}
+Não salvei: {}	Could not save: {}
+Verificando: {}	Scanning: {}
+{}% · {} de {} · faltam cerca de {}	{}% · {} of {} · about {} left
+Calculando o tempo... {} para verificar.	Working out the time... {} to scan.
+{} arquivos verificados em {} min {} s.	{} files scanned in {} min {} s.
+Parar a verificação	Stop the scan
+A verificação não terminou	The scan did not finish
+Verificação interrompida	Scan stopped
+Você parou a verificação antes do fim.	You stopped the scan before the end.
+{} arquivos verificados em {}.	{} files scanned in {}.
+{} não puderam ser lidos.	{} could not be read.
+Nenhuma ameaça encontrada	No threats found
+Nada grave	Nothing serious
+1 item para você ver	1 item for you to review
+{} itens para você ver	{} items for you to review
+· {} leve(s) · {} arquivos	· {} minor · {} files
+· {} arquivos verificados	· {} files scanned
+Prender os graves ({})	Quarantine serious ({})
+Manda de uma vez para a quarentena os vírus confirmados e os alertas altos. Arquivos do Windows e de programas instalados ficam de fora. Dá para devolver depois.	Sends confirmed viruses and high alerts to quarantine at once. Files from Windows and installed programs are left out. You can restore them later.
+O que fazer	What to do
+O arquivo fica preso e não consegue rodar. Dá para devolver depois.	The file is locked away and cannot run. You can give it back later.
+Nenhuma verificação ainda	No scan yet
+Escolha o que verificar. O resultado aparece aqui.	Choose what to scan. The result shows up here.
+Proteção	Protection
+Proteção em tempo real	Real-time protection
+Vigia arquivos novos, programas suspeitos e drivers perigosos.	Watches new files, suspicious programs and dangerous drivers.
+Ligar	Turn on
+Prender ameaças automaticamente	Quarantine threats automatically
+Vírus confirmado vai direto para a quarentena, sem perguntar.	A confirmed virus goes straight to quarantine, without asking.
+Proteção contra sequestro de arquivos	Protection against file hijacking
+Avisa na hora se um vírus de resgate (ransomware) mexer nos seus Documentos.	Warns you right away if ransomware touches your Documents.
+Bloquear ameaças conhecidas	Block known threats
+Impede contato com milhares de endereços usados por golpistas e vírus.	Prevents contact with thousands of addresses used by scammers and viruses.
+Modo Wi-Fi público	Public Wi-Fi mode
+Em cafés, hotéis e aeroportos: ninguém na rede se conecta ao seu computador.	In cafés, hotels and airports: nobody on the network can connect to your computer.
+Privacidade	Privacy
+Avisar uso da câmera e do microfone	Warn about camera and microphone use
+Mostra um aviso quando um programa começar a usá-los.	Shows a warning when a program starts using them.
+Menos coleta de dados pelo Windows	Less data collection by Windows
+Bloqueia o envio de dados de uso (telemetria) à Microsoft.	Blocks the sending of usage data (telemetry) to Microsoft.
+Emergência	Emergency
+Cortar a internet	Cut the internet
+Isola este computador na hora, se achar que está sendo invadido.	Isolates this computer at once, if you think it is being broken into.
+Cortar agora	Cut now
+Arquivos presos	Quarantined files
+A quarentena está vazia	The quarantine is empty
+Quando o MortalBow prender um arquivo, ele aparece aqui para você decidir o que fazer.	When MortalBow quarantines a file, it shows up here for you to decide what to do.
+{} · preso {} · {}	{} · quarantined {} · {}
+Apagar	Delete
+Apaga para sempre.	Deletes it for good.
+Devolver	Give back
+Só devolva se tiver certeza de que o arquivo é seguro.	Only give it back if you are sure the file is safe.
+Alertas	Alerts
+Tudo	All
+Clique em uma linha para ver os detalhes.	Click a row to see the details.
+Nada por aqui	Nothing here
+Nenhum alerta até agora. Isso é bom.	No alerts so far. That is good.
+Auditorias	Audits
+Para quem conhece redes e Windows · versão {} · dados em {}	For people who know networks and Windows · version {} · data in {}
+Regras	Rules
+Livre	Open
+Restrito	Restricted
+Tudo sai, menos o bloqueado.	Everything goes out, except what is blocked.
+Nada sai, menos o permitido.	Nothing goes out, except what is allowed.
+Bloquear	Block
+Permitir	Allow
+C:\\pasta\\app.exe  ou  1.2.3.0/24	C:\\folder\\app.exe  or  1.2.3.0/24
+Nenhuma regra	No rules
+Digite um programa ou endereço acima para permitir ou bloquear.	Type a program or address above to allow or block it.
+Remover	Remove
+Listas de bloqueio	Blocklists
+{} endereços bloqueados	{} addresses blocked
+Drivers e proteções	Drivers and protections
+Drivers vulneráveis e proteções do Windows.	Vulnerable drivers and Windows protections.
+Configuração do Windows	Windows settings
+Nota de segurança e o que corrigir.	Security score and what to fix.
+Senhas e chaves expostas	Exposed passwords and keys
+Segredos guardados em texto puro.	Secrets stored in plain text.
+Câmera e microfone	Camera and microphone
+Quem usou e quando.	Who used them and when.
+Extensões dos navegadores	Browser extensions
+As que leem todos os sites ou vieram de fora da loja.	The ones that read every site or came from outside the store.
+DNS em uso	DNS in use
+Qual DNS o Windows e cada navegador usam.	Which DNS Windows and each browser use.
+MortalBow {} — extensões dos navegadores: {} item(ns)	MortalBow {} — browser extensions: {} item(s)
+Corrigir tudo	Fix everything
+Nada para corrigir automaticamente. O que sobra na auditoria precisa da sua decisão.	Nothing to fix automatically. What is left in the audit needs your decision.
+Ajusta a configuração do Windows. Mostra a lista antes de fazer.	Adjusts the Windows settings. Shows the list before doing it.
+Nenhuma extensão instalada por você	No extension installed by you
+Procurei no Chrome, Edge, Brave, Vivaldi, Opera e Firefox.	I looked in Chrome, Edge, Brave, Vivaldi, Opera and Firefox.
+Nada fora do comum	Nothing out of the ordinary
+1 item para conferir	1 item to check
+{} itens para conferir	{} items to check
+· {} no total	· {} in total
+Escolha uma auditoria	Choose an audit
+Nenhuma delas muda nada no sistema.	None of them changes anything in the system.
+Desinstalar o MortalBow?	Uninstall MortalBow?
+A proteção em tempo real e todos os bloqueios de internet serão removidos.	Real-time protection and all internet blocks will be removed.
+Apagar também meus dados	Also delete my data
+Configurações, histórico e quarentena.	Settings, history and quarantine.
+Desinstalar	Uninstall
+Manter instalado	Keep installed
+Não foi desinstalado: {}	Not uninstalled: {}
+Aparência	Appearance
+Escolha as cores do MortalBow. A proteção é a mesma em todos os temas.	Choose MortalBow's colors. The protection is the same in every theme.
+Fundo em movimento	Moving background
+As cores do fundo se movem devagar. Para sozinho quando a janela não está em uso.	The background colors move slowly. It stops by itself when the window is not in use.
+Pronto	Done
+Perfil: {}	Profile: {}
+O MortalBow não mexe no navegador: ele abre a página certa e você decide lá.	MortalBow does not touch the browser: it opens the right page and you decide there.
+Abrir no {}	Open in {}
+Abrir em {}	Open in {}
+Abrindo o {}. Na página que abrir, clique em Remover na extensão que quiser tirar.	Opening {}. On the page that opens, click Remove on the extension you want to take out.
+Não consegui abrir o navegador. Abra o menu dele e entre em Extensões.	Could not open the browser. Open its menu and go to Extensions.
+Sem mais detalhes.	No further details.
+Bloquear sempre	Always block
+Permitir este programa	Allow this program
+Há uma verificação em andamento	A scan is in progress
+Se você sair do MortalBow agora, a verificação é cancelada e o que já foi verificado se perde. Minimizando, ela continua.	If you quit MortalBow now, the scan is cancelled and what was already scanned is lost. Minimized, it keeps going.
+Continuar verificando	Keep scanning
+Minimizar	Minimize
+Sair e cancelar	Quit and cancel
+Corrigir a configuração do Windows?	Fix the Windows settings?
+O MortalBow vai fazer estes ajustes. São seguros e podem ser desfeitos nas configurações do Windows.	MortalBow will make these adjustments. They are safe and can be undone in the Windows settings.
+O que pode atrapalhar algum programa fica de fora e continua na auditoria, com o passo a passo.	Anything that could get in the way of a program is left out and stays in the audit, with step-by-step instructions.
+Correções pedidas. O resultado aparece aqui em alguns segundos.	Fixes requested. The result shows up here in a few seconds.
+Cortar a internet?	Cut the internet?
+Nada entra nem sai deste computador até você religar em Proteções.	Nothing comes into or goes out of this computer until you reconnect in Protections.
+Apagar para sempre?	Delete for good?
+"{}" será apagado da quarentena. Não dá para desfazer.	"{}" will be deleted from quarantine. This cannot be undone.
+e outros	and others
+Prender os alertas graves?	Quarantine the serious alerts?
+{} arquivo(s) vão para a quarentena: {}. Arquivos do Windows e de programas instalados ficam de fora. Dá para devolver depois, na aba Quarentena.	{} file(s) will go to quarantine: {}. Files from Windows and installed programs are left out. You can restore them later, in the Quarantine tab.
+Prender	Quarantine
+Este arquivo é de um programa instalado	This file belongs to an installed program
+"{}" faz parte de um programa instalado ou do Windows. Não é um vírus confirmado, só uma suspeita. Prender pode fazer o programa parar de funcionar.	"{}" is part of an installed program or of Windows. It is not a confirmed virus, only a suspicion. Quarantining it may make the program stop working.
+Prender mesmo assim	Quarantine anyway
+Driver com falha conhecida	Driver with a known flaw
+"{}" é de um programa legítimo instalado, mas tem uma falha que vírus podem aproveitar. Se você usa o programa, pode manter. Se não usa, desinstale o programa pelo Windows. Não prenda o arquivo: o programa quebraria.	"{}" belongs to a legitimate installed program, but it has a flaw that viruses can exploit. If you use the program, you can keep it. If you do not, uninstall the program through Windows. Do not quarantine the file: the program would break.
+Abrir a lista de programas	Open the list of programs
+O MortalBow continua aberto	MortalBow is still open
+Ele fica aqui, perto do relógio. Clique no ícone para abrir; botão direito para sair.	It stays here, near the clock. Click the icon to open it; right-click to quit.
+Início	Home
+Proteções	Protections
+Avançado	Advanced
+Aparência: cores do aplicativo	Appearance: app colors
+Verificando {}%	Scanning {}%
+Verificando · {} arquivos	Scanning · {} files
+Ver a verificação em andamento	See the scan in progress
+Procura arquivos perigosos ou disfarçados.	Looks for dangerous or disguised files.
+Toda mudança pede a confirmação do Windows.	Every change asks for Windows confirmation.
+Arquivos presos não conseguem rodar nem fazer mal.	Quarantined files cannot run or do harm.
+Tudo o que o MortalBow encontrou ou fez.	Everything MortalBow found or did.
+Regras de firewall e auditorias.	Firewall rules and audits.
+Próxima página	Next page
+Página anterior	Previous page
+Página {} de {} · {} itens	Page {} of {} · {} items
+Restaurar	Restore
+Maximizar	Maximize
+consulta ao log '{}' falhou: {}	query to log '{}' failed: {}
+não achei a pasta do Windows: {}	could not find the Windows folder: {}
+não criei o atalho {}: {}	could not create the shortcut {}: {}
+não agendei a remoção de {}: {}	could not schedule the removal of {}: {}
+MortalBow — protegendo este computador	MortalBow — protecting this computer
+Sair	Quit
+janela principal desconhecida	unknown main window
+a bandeja não respondeu	the tray did not respond
+a elevação foi recusada ou falhou	elevation was refused or failed
+não abri o motor de filtragem (erro 0x{}). Precisa de administrador.	could not open the filtering engine (error 0x{}). Administrator needed.
+Filtros do MortalBow	MortalBow filters
+não registrei o provedor (erro 0x{})	could not register the provider (error 0x{})
+não registrei a subcamada (erro 0x{})	could not register the sublayer (error 0x{})
+não listei os filtros (erro 0x{})	could not list the filters (error 0x{})
+executável não encontrado: {}	executable not found: {}
+erro 0x{}	error 0x{}
+não iniciei a transação (erro 0x{})	could not start the transaction (error 0x{})
+não removi um filtro antigo (erro 0x{}); nada foi alterado	could not remove an old filter (error 0x{}); nothing was changed
+não confirmei a transação (erro 0x{}); nada foi alterado	could not commit the transaction (error 0x{}); nothing was changed
+filtros removidos, mas a limpeza final falhou (erro 0x{})	filters removed, but the final cleanup failed (error 0x{})
+[CRITICO] {}	[CRITICAL] {}
+[ALTO] {}	[HIGH] {}
+[MEDIO] {}	[MEDIUM] {}
+[BAIXO] {}	[LOW] {}
+{} [CRITICO] {}	{} [CRITICAL] {}
+{} [ALTO] {}	{} [HIGH] {}
+{} [MEDIO] {}	{} [MEDIUM] {}
+{} [BAIXO] {}	{} [LOW] {}
+ligado	on
+desligado	off
+nenhuma	none
+nenhum	none
+sim	yes
+DESENVOLVIMENTO	DEVELOPMENT
+Idioma	Language
+Automático	Automatic
+Automático usa o idioma do Windows. O que o MortalBow não tiver aparece em inglês.	Automatic uses the Windows language. Anything MortalBow does not have shows up in English.
+Anti-sequestro	Anti-ransomware
+Avisar quando houver versão nova	Tell me when there is a new version
+Uma vez por dia, pergunta ao GitHub qual é a versão mais nova. Não envia nada do seu computador e não baixa nada sozinho.	Once a day, asks GitHub which version is the newest. It sends nothing from your computer and downloads nothing by itself.
+Versão {} disponível	Version {} available
+Versão nova	New version
+Abre a página da versão nova no GitHub. Nada é baixado sozinho.	Opens the new version's page on GitHub. Nothing is downloaded by itself.
+endereço recusado	address refused
+não consegui abrir o navegador	could not open the browser

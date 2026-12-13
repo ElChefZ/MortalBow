@@ -1,0 +1,579 @@
+# pt	es (origem em português, TAB, tradução; faltas: tools/i18n_extract.py --missing es)
+Regra de firewall adicionada	Regla de firewall añadida
+Regra de firewall removida	Regla de firewall eliminada
+Zona {}: {}	Zona {}: {}
+Isolamento ativado: rede cortada	Aislamiento activado: red cortada
+Isolamento desativado	Aislamiento desactivado
+Configuração alterada	Configuración cambiada
+Modo furtivo ligado: conexões de entrada recusadas	Modo sigiloso activado: conexiones entrantes rechazadas
+Modo furtivo desligado	Modo sigiloso desactivado
+enviado manualmente	enviado manualmente
+Arquivo enviado para a quarentena	Archivo enviado a cuarentena
+Arquivo não foi para a quarentena	El archivo no fue a cuarentena
+Arquivo restaurado da quarentena	Archivo restaurado de la cuarentena
+Banimento removido: {}	Bloqueo eliminado: {}
+Configuração do Windows corrigida: {} de {} item(ns)	Configuración de Windows corregida: {} de {} elemento(s)
+Lista atualizada: {} versão {}	Lista actualizada: {} versión {}
+MortalBow instalado	MortalBow instalado
+Regras YARA não carregaram; seguindo sem elas	Las reglas YARA no se cargaron; se continúa sin ellas
+Regra de firewall não aplicada	Regla de firewall no aplicada
+Falha ao aplicar o firewall ({})	Error al aplicar el firewall ({})
+Aviso na configuração	Aviso en la configuración
+início	inicio
+configuração mudou	la configuración cambió
+Não consegui vigiar a pasta	No se pudo vigilar la carpeta
+Vigia de pastas não iniciou	El vigilante de carpetas no se inició
+Não li o log de segurança	No se pudo leer el registro de seguridad
+IP banido por tentativas de logon: {}	IP bloqueada por intentos de inicio de sesión: {}
+Banido até {}	Bloqueada hasta {}
+um programa apagou as cópias de segurança do Windows (possível ransomware)	un programa borró las copias de seguridad de Windows (posible ransomware)
+Conexão de saída bloqueada	Conexión saliente bloqueada
+{}:{} (protocolo {})	{}:{} (protocolo {})
+isolamento automático	aislamiento automático
+ISOLAMENTO ATIVADO: {}	AISLAMIENTO ACTIVADO: {}
+Toda a rede foi cortada. Investigue e depois rode: mortalbow isolate off	Se cortó toda la red. Investiga y luego ejecuta: mortalbow isolate off
+sumiu ou foi renomeado	desapareció o fue renombrado
+foi alterado	fue modificado
+Arquivo-isca {}: possível ransomware	Archivo señuelo {}: posible ransomware
+Se não foi você: desligue o PC pelo botão agora e restaure de um backup. Para rearmar a isca: mortalbow protect add <pasta>.	Si no fuiste tú: apaga el PC con el botón ahora y restaura desde una copia de seguridad. Para rearmar el señuelo: mortalbow protect add <carpeta>.
+um arquivo-isca foi alterado (possível ransomware)	un archivo señuelo fue modificado (posible ransomware)
+Novo serviço de driver: {}	Nuevo servicio de controlador: {}
+Serviço de driver desativado: {}	Servicio de controlador desactivado: {}
+Não carrega no próximo início. Se já estava carregado, reinicie o PC.	No se cargará en el próximo inicio. Si ya estaba cargado, reinicia el PC.
+Não consegui desativar o serviço {}	No se pudo desactivar el servicio {}
+o antivírus caiu logo após um driver suspeito	el antivirus cayó justo después de un controlador sospechoso
+Muitos arquivos alterados em poucos segundos numa pasta protegida	Muchos archivos modificados en pocos segundos en una carpeta protegida
+Se você não está copiando, extraindo ou sincronizando arquivos agora, pode ser ransomware.	Si no estás copiando, extrayendo o sincronizando archivos ahora, puede ser ransomware.
+Não consegui mover para a quarentena	No se pudo mover a cuarentena
+grande demais	demasiado grande
+O serviço MortalBow parou com erro	El servicio MortalBow se detuvo con un error
+Serviço MortalBow iniciado	Servicio MortalBow iniciado
+Serviço MortalBow parado	Servicio MortalBow detenido
+As regras de firewall continuam valendo.	Las reglas del firewall siguen vigentes.
+pai: {}	padre: {}
+Documento abriu um interpretador de comandos	Un documento abrió un intérprete de comandos
+É o padrão de macro maliciosa. Se você acabou de abrir um anexo, desconecte a rede e passe uma varredura.	Es el patrón de una macro maliciosa. Si acabas de abrir un adjunto, desconecta la red y haz un análisis.
+Apagando cópias de segurança do Windows (passo típico de ransomware)	Borrando copias de seguridad de Windows (paso típico de ransomware)
+Se não foi você: corte a rede agora (mortalbow isolate on) e desligue o PC pelo botão se os arquivos começarem a mudar.	Si no fuiste tú: corta la red ahora (mortalbow isolate on) y apaga el PC con el botón si los archivos empiezan a cambiar.
+PowerShell com comando escondido	PowerShell con un comando oculto
+Uso normal raramente esconde a janela e codifica o comando ao mesmo tempo. Investigue o processo pai.	El uso normal rara vez oculta la ventana y codifica el comando a la vez. Investiga el proceso padre.
+Tentativa de desligar ou cegar a proteção	Intento de apagar o cegar la protección
+Se não foi você, trate como invasão em andamento: corte a rede e confira o Defender e o firewall.	Si no fuiste tú, trátalo como una intrusión en curso: corta la red y revisa Defender y el firewall.
+Ferramenta do Windows usada para baixar ou executar código	Herramienta de Windows usada para descargar o ejecutar código
+Técnica comum para burlar antivírus. Investigue de onde veio o comando.	Técnica habitual para burlar el antivirus. Investiga de dónde vino el comando.
+Programa minerando criptomoeda	Programa minando criptomonedas
+Se não foi você que instalou, encerre o processo e remova o arquivo.	Si no lo instalaste tú, termina el proceso y elimina el archivo.
+Registro manual de driver de kernel	Registro manual de un controlador de kernel
+Instalador legítimo raramente faz isso pela linha de comando. Veja também o alerta do escudo de drivers.	Un instalador legítimo rara vez hace esto desde la línea de comandos. Consulta también la alerta del escudo de controladores.
+aponta para pasta temporária, de downloads ou pública	apunta a una carpeta temporal, de descargas o pública
+usa técnica de comando escondido ou de download	usa una técnica de comando oculto o de descarga
+inicia um script com o Windows	inicia un script con Windows
+Inicialização automática suspeita: {}	Inicio automático sospechoso: {}
+Motivo: {}.	Motivo: {}.
+Se não reconhece, desative em Gerenciador de Tarefas > Inicializar e investigue o arquivo.	Si no lo reconoces, desactívalo en Administrador de tareas > Inicio e investiga el archivo.
+Para remover: abra a página de extensões do navegador, ache esta extensão e clique em Remover.	Para eliminarla: abre la página de extensiones del navegador, busca esta extensión y haz clic en Quitar.
+veio de fora da loja oficial e pode ler todos os sites	vino de fuera de la tienda oficial y puede leer todos los sitios
+Extensão de fora da loja não passa pela revisão do navegador. Se não foi você que instalou, remova. {}	Una extensión de fuera de la tienda no pasa por la revisión del navegador. Si no la instalaste tú, elimínala. {}
+veio de fora da loja oficial	vino de fuera de la tienda oficial
+carteira de criptomoedas	cartera de criptomonedas
+Confirme que é a oficial: abra a extensão a partir do site do projeto e compare o endereço da loja. Deixe no mesmo perfil só as carteiras.	Confirma que es la oficial: abre la extensión desde el sitio del proyecto y compara la dirección de la tienda. Deja en el mismo perfil solo las carteras.
+VPN ou proxy: controla por onde a navegação passa	VPN o proxy: controla por dónde pasa la navegación
+Com ela ligada, os sites e o DNS deste navegador passam pelo servidor da extensão, e bloqueios feitos no DNS do Windows deixam de valer ali. Mantenha só se você usa. {}	Con ella activada, los sitios y el DNS de este navegador pasan por el servidor de la extensión, y los bloqueos hechos en el DNS de Windows dejan de aplicarse ahí. Mantenla solo si la usas. {}
+bloqueador de anúncios: lê todos os sites para funcionar	bloqueador de anuncios: lee todos los sitios para funcionar
+É o esperado para esse tipo. Um bloqueador só já basta; dois fazem o mesmo trabalho. {}	Es lo esperado para este tipo. Con un bloqueador basta; dos hacen el mismo trabajo. {}
+pode ler e alterar todos os sites que você abre	puede leer y modificar todos los sitios que abres
+Mantenha só se você reconhece e usa. {}	Mantenla solo si la reconoces y la usas. {}
+acesso limitado	acceso limitado
+versão {} · id {}	versión {} · id {}
+Permissões sensíveis: {}	Permisos sensibles: {}
+Carteira cripto junto de outras extensões	Cartera cripto junto a otras extensiones
+{} divide o perfil com {} extensão(ões) que leem todos os sites	{} comparte el perfil con {} extensión(es) que leen todos los sitios
+Carteiras: {}	Carteras: {}
+Também leem todos os sites neste perfil: {}	También leen todos los sitios en este perfil: {}
+Uma extensão que lê todos os sites consegue alterar o que uma página de cripto mostra, inclusive um endereço de destino. Remova as outras deste perfil, ou crie um perfil só para as carteiras.	Una extensión que lee todos los sitios puede cambiar lo que muestra una página de cripto, incluida una dirección de destino. Quita las demás de este perfil o crea un perfil solo para las carteras.
+Quad9 (bloqueia sites maliciosos)	Quad9 (bloquea sitios maliciosos)
+roteador ou rede local	router o red local
+provedor não reconhecido	proveedor no reconocido
+DNS do Windows: não consegui ler	DNS de Windows: no se pudo leer
+Sem essa informação, só dá para conferir os navegadores.	Sin esa información, solo se pueden comprobar los navegadores.
+DNS que o Windows usa	DNS que usa Windows
+O Windows pergunta ao roteador; quem responde de verdade é o DNS configurado no roteador.	Windows pregunta al router; quien responde de verdad es el DNS configurado en el router.
+DNS criptografado ligado no Windows	DNS cifrado activado en Windows
+As consultas de DNS do Windows saem sem criptografia	Las consultas DNS de Windows salen sin cifrar
+O provedor de internet e quem estiver na mesma rede conseguem ver e alterar os endereços consultados.	El proveedor de internet y cualquiera en la misma red pueden ver y alterar las direcciones consultadas.
+Opcional: em Configurações > Rede e Internet > (sua rede) > Servidor DNS, escolha Manual, um servidor como 9.9.9.9 e 'DNS sobre HTTPS: Ativado'.	Opcional: en Configuración > Red e Internet > (tu red) > Servidor DNS, elige Manual, un servidor como 9.9.9.9 y 'DNS sobre HTTPS: Activado'.
+{} (perfil {})	{} (perfil {})
+{}: usa o DNS do Windows	{}: usa el DNS de Windows
+{}: DNS seguro desligado, usa o DNS do Windows	{}: DNS seguro desactivado, usa el DNS de Windows
+{}: usa {}, o mesmo do Windows	{}: usa {}, el mismo que Windows
+{}: usa DNS próprio ({}) e ignora o do Windows e do roteador	{}: usa su propio DNS ({}) e ignora el de Windows y el del router
+Bloqueios de sites feitos no DNS do roteador ou do Windows não valem neste navegador.	Los bloqueos de sitios hechos en el DNS del router o de Windows no se aplican en este navegador.
+Nas configurações de privacidade e segurança do navegador, mude o DNS seguro para o padrão do sistema, ou escolha o mesmo provedor do roteador.	En la configuración de privacidad y seguridad del navegador, cambia el DNS seguro al predeterminado del sistema o elige el mismo proveedor que el router.
+inicia no boot	se inicia en el arranque
+inicia com o sistema	se inicia con el sistema
+automático	automático
+sob demanda	bajo demanda
+início desconhecido	inicio desconocido
+em pasta de usuário/temporária	en una carpeta de usuario/temporal
+em ProgramData	en ProgramData
+fora das pastas do sistema	fuera de las carpetas del sistema
+em Arquivos de Programas	en Archivos de programa
+com caminho de dispositivo (não resolvido)	con ruta de dispositivo (no resuelta)
+Serviço de driver '{}' {}	Servicio de controlador '{}' {}
+Driver legítimo quase sempre fica em System32\\drivers. Se você não reconhece, desative o serviço (sc config <nome> start= disabled) e investigue o arquivo.	Un controlador legítimo casi siempre está en System32\\drivers. Si no lo reconoces, desactiva el servicio (sc config <nombre> start= disabled) e investiga el archivo.
+vulnerável	vulnerable
+Casou pelo Authentihash (hash do código assinado): é o mesmo driver da lista, mesmo que o SHA-256 do arquivo inteiro seja outro.	Coincidió por Authentihash (hash del código firmado): es el mismo controlador de la lista, aunque el SHA-256 del archivo completo sea otro.
+Registrado como serviço de driver: {}	Registrado como servicio de controlador: {}
+Driver {} conhecido: {}	Controlador {} conocido: {}
+Se não faz parte de um programa que você usa, desative o serviço e remova o arquivo. Se faz, atualize o programa: o fabricante costuma ter versão corrigida.	Si no forma parte de un programa que usas, desactiva el servicio y elimina el archivo. Si forma parte, actualiza el programa: el fabricante suele tener una versión corregida.
+Integridade de Memória (HVCI) não está ligada	La Integridad de memoria (HVCI) no está activada
+É a principal barreira contra driver vulnerável: com ela ligada, o Windows aplica a lista de bloqueio de drivers no kernel.	Es la principal barrera contra controladores vulnerables: con ella activada, Windows aplica la lista de bloqueo de controladores en el kernel.
+Segurança do Windows > Segurança do dispositivo > Isolamento de núcleo > Integridade da memória: Ativado. Reinicie.	Seguridad de Windows > Seguridad del dispositivo > Aislamiento del núcleo > Integridad de memoria: Activado. Reinicia.
+Lista de drivers vulneráveis da Microsoft está desligada	La lista de controladores vulnerables de Microsoft está desactivada
+Segurança do Windows > Segurança do dispositivo > Isolamento de núcleo > Lista de bloqueio de drivers vulneráveis da Microsoft: Ativado.	Seguridad de Windows > Seguridad del dispositivo > Aislamiento del núcleo > Lista de bloqueo de controladores vulnerables de Microsoft: Activado.
+Lista de drivers vulneráveis: sem valor no registro	Lista de controladores vulnerables: sin valor en el registro
+No Windows 11 22H2 ou mais novo o padrão é ligada. Confira no app Segurança do Windows.	En Windows 11 22H2 o posterior viene activada por defecto. Compruébalo en la app Seguridad de Windows.
+Secure Boot está desligado	El Arranque seguro está desactivado
+Sem ele, um bootkit pode carregar antes do Windows e desligar as outras proteções.	Sin él, un bootkit puede cargarse antes que Windows y apagar las demás protecciones.
+Ligue o Secure Boot na configuração UEFI da placa-mãe.	Activa el Arranque seguro en la configuración UEFI de la placa base.
+Não foi possível ler o estado do Secure Boot	No se pudo leer el estado del Arranque seguro
+PC em modo BIOS legado não tem Secure Boot.	Un PC en modo BIOS heredado no tiene Arranque seguro.
+UAC está desligado	El UAC está desactivado
+Todo programa já roda como administrador, que é exatamente o que um ataque por driver precisa.	Todo programa ya se ejecuta como administrador, justo lo que necesita un ataque por controlador.
+Painel de Controle > Contas de Usuário > Alterar configurações de Controle de Conta de Usuário.	Panel de control > Cuentas de usuario > Cambiar configuración de Control de cuentas de usuario.
+UAC eleva sem perguntar	El UAC eleva sin preguntar
+ConsentPromptBehaviorAdmin = 0: qualquer programa vira administrador em silêncio.	ConsentPromptBehaviorAdmin = 0: cualquier programa se vuelve administrador en silencio.
+Suba o controle do UAC para 'Sempre notificar'.	Sube el control del UAC a 'Notificarme siempre'.
+UAC no nível padrão	UAC en el nivel predeterminado
+No padrão, alguns binários do Windows elevam sem aviso, o que permite técnicas conhecidas de contorno.	En el nivel predeterminado, algunos binarios de Windows elevan sin aviso, lo que permite técnicas de evasión conocidas.
+Opcional: suba para 'Sempre notificar'.	Opcional: súbelo a 'Notificarme siempre'.
+Ameaça: {}	Amenaza: {}
+Onde: {}	Dónde: {}
+E mais {} arquivo(s).	Y {} archivo(s) más.
+Este é o arquivo de teste padrão dos antivírus. Não é um vírus de verdade.	Este es el archivo de prueba estándar de los antivirus. No es un virus de verdad.
+Abra a Segurança do Windows > Proteção contra vírus e ameaças > Histórico de proteção	Abre Seguridad de Windows > Protección antivirus y contra amenazas > Historial de protección
+O que fazer: {} e confirme a ação recomendada.	Qué hacer: {} y confirma la acción recomendada.
+O Windows Defender encontrou uma ameaça	Windows Defender encontró una amenaza
+Ação do Windows: {}	Acción de Windows: {}
+O Windows já cuidou disso. Nada a fazer.	Windows ya se ocupó de esto. No hay nada que hacer.
+O Windows Defender tratou uma ameaça	Windows Defender trató una amenaza
+Erro: {}	Error: {}
+O que fazer: {} e tente a ação de novo.	Qué hacer: {} e intenta la acción de nuevo.
+O Windows Defender não conseguiu remover uma ameaça	Windows Defender no pudo eliminar una amenaza
+Ligar o Controle de Conta de Usuário (vale após reiniciar)	Activar el Control de cuentas de usuario (se aplica tras reiniciar)
+Voltar o aviso do Windows a perguntar antes de dar permissão de administrador	Hacer que Windows vuelva a preguntar antes de dar permiso de administrador
+Ligar a lista de drivers vulneráveis da Microsoft	Activar la lista de controladores vulnerables de Microsoft
+Remover a política que desliga o Microsoft Defender	Quitar la directiva que desactiva Microsoft Defender
+Remover a política que desliga a proteção em tempo real do Defender	Quitar la directiva que desactiva la protección en tiempo real de Defender
+Ligar o Firewall do Windows em todos os perfis	Activar el Firewall de Windows en todos los perfiles
+Exigir autenticação em nível de rede na Área de Trabalho Remota	Exigir autenticación a nivel de red en Escritorio remoto
+Desligar o protocolo antigo SMBv1	Desactivar el protocolo antiguo SMBv1
+Parar de guardar senhas em texto puro na memória (WDigest)	Dejar de guardar contraseñas en texto plano en la memoria (WDigest)
+Ligar o SmartScreen para programas baixados	Activar SmartScreen para programas descargados
+Religar as atualizações automáticas do Windows	Volver a activar las actualizaciones automáticas de Windows
+Mostrar as extensões dos arquivos no Explorador	Mostrar las extensiones de los archivos en el Explorador
+Parar de conectar sozinho à rede Wi-Fi sem proteção "{}"	Dejar de conectarse solo a la red Wi-Fi sin protección "{}"
+Microsoft Defender desligado por política	Microsoft Defender desactivado por directiva
+Uma política de registro desativa o antivírus. Malware costuma criar essa chave.	Una directiva del registro desactiva el antivirus. El malware suele crear esta clave.
+Remova a política DisableAntiSpyware (HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender) se não foi você que colocou.	Quita la directiva DisableAntiSpyware (HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender) si no la pusiste tú.
+Proteção em tempo real do Defender desligada	Protección en tiempo real de Defender desactivada
+Segurança do Windows > Proteção contra vírus e ameaças > Gerenciar configurações > Proteção em tempo real.	Seguridad de Windows > Protección antivirus y contra amenazas > Administrar la configuración > Protección en tiempo real.
+domínio	dominio
+público	público
+Firewall do Windows desligado no perfil {}	Firewall de Windows desactivado en el perfil {}
+Segurança do Windows > Firewall e proteção de rede: ative o perfil.	Seguridad de Windows > Firewall y protección de red: activa el perfil.
+Área de Trabalho Remota ligada sem autenticação em nível de rede	Escritorio remoto activado sin autenticación a nivel de red
+Qualquer um na rede chega à tela de logon e pode tentar senhas.	Cualquiera en la red llega a la pantalla de inicio de sesión y puede probar contraseñas.
+Configurações > Sistema > Área de Trabalho Remota: exija NLA, ou desligue se não usa.	Configuración > Sistema > Escritorio remoto: exige NLA, o desactívalo si no lo usas.
+Área de Trabalho Remota está ligada	Escritorio remoto está activado
+É o alvo nº 1 de força bruta. O anti força-bruta do MortalBow cobre, mas o melhor é não expor.	Es el objetivo n.º 1 de la fuerza bruta. La protección de MortalBow lo cubre, pero lo mejor es no exponerlo.
+Desligue se não usa; se usa, nunca abra a porta 3389 no roteador.	Desactívalo si no lo usas; si lo usas, nunca abras el puerto 3389 en el router.
+SMBv1 está ligado	SMBv1 está activado
+Protocolo antigo, usado por worms como o WannaCry.	Protocolo antiguo, usado por gusanos como WannaCry.
+Recursos do Windows: desmarque 'Suporte para Compartilhamento de Arquivos SMB 1.0/CIFS'.	Características de Windows: desmarca 'Compatibilidad con el protocolo para compartir archivos SMB 1.0/CIFS'.
+Logon automático com senha gravada no registro	Inicio de sesión automático con la contraseña guardada en el registro
+A senha fica em texto puro em Winlogon\\DefaultPassword.	La contraseña queda en texto plano en Winlogon\\DefaultPassword.
+Execute 'netplwiz' e volte a exigir senha; apague o valor DefaultPassword.	Ejecuta 'netplwiz' y vuelve a exigir contraseña; borra el valor DefaultPassword.
+WDigest guarda senhas em texto puro na memória	WDigest guarda contraseñas en texto plano en la memoria
+Facilita roubo de credenciais com ferramentas como Mimikatz.	Facilita el robo de credenciales con herramientas como Mimikatz.
+Defina UseLogonCredential = 0 em HKLM\\SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest.	Define UseLogonCredential = 0 en HKLM\\SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest.
+Proteção da LSA não está ligada	La protección de LSA no está activada
+Com ela, programas comuns não leem as credenciais na memória do sistema.	Con ella, los programas comunes no pueden leer las credenciales en la memoria del sistema.
+Segurança do Windows > Segurança do dispositivo > Isolamento de núcleo > Proteção da autoridade de segurança local.	Seguridad de Windows > Seguridad del dispositivo > Aislamiento del núcleo > Protección de la autoridad de seguridad local.
+SmartScreen desligado	SmartScreen desactivado
+Ele avisa antes de abrir programa baixado desconhecido.	Avisa antes de abrir un programa descargado desconocido.
+Segurança do Windows > Controle de aplicativos e do navegador > Proteção baseada em reputação.	Seguridad de Windows > Control de aplicaciones y navegador > Protección basada en reputación.
+O Explorer esconde as extensões dos arquivos	El Explorador oculta las extensiones de los archivos
+É o que faz 'fatura.pdf.exe' parecer um PDF.	Es lo que hace que 'factura.pdf.exe' parezca un PDF.
+Explorador de Arquivos > Exibir > Mostrar > Extensões de nomes de arquivos.	Explorador de archivos > Ver > Mostrar > Extensiones de nombre de archivo.
+Windows Script Host ligado	Windows Script Host activado
+Arquivos .js/.vbs recebidos por e-mail executam com dois cliques.	Los archivos .js/.vbs recibidos por correo se ejecutan con doble clic.
+Se você não usa scripts .vbs/.js: defina Enabled = 0 em HKLM\\SOFTWARE\\Microsoft\\Windows Script Host\\Settings.	Si no usas scripts .vbs/.js: define Enabled = 0 en HKLM\\SOFTWARE\\Microsoft\\Windows Script Host\\Settings.
+Acesso controlado a pastas está desligado	El acceso controlado a carpetas está desactivado
+É a proteção do Windows que impede programa desconhecido de alterar Documentos, Imagens etc. É o bloqueio de ransomware que o MortalBow, sem driver, não consegue fazer.	Es la protección de Windows que impide que un programa desconocido modifique Documentos, Imágenes, etc. Es el bloqueo de ransomware que MortalBow, sin controlador, no puede hacer.
+Segurança do Windows > Proteção contra vírus e ameaças > Proteção contra ransomware > Acesso a pastas controlado. Programas legítimos bloqueados podem ser liberados ali.	Seguridad de Windows > Protección antivirus y contra amenazas > Protección contra ransomware > Acceso controlado a carpetas. Los programas legítimos bloqueados se pueden permitir ahí.
+Atualizações automáticas do Windows desligadas	Actualizaciones automáticas de Windows desactivadas
+Falhas já corrigidas pela Microsoft continuam abertas neste PC.	Los fallos ya corregidos por Microsoft siguen abiertos en este PC.
+Configurações > Windows Update: reative. Se foi uma política ou ferramenta de 'otimização', desfaça.	Configuración > Windows Update: reactívalo. Si fue una directiva o una herramienta de 'optimización', deshazlo.
+Há atualizações esperando o PC reiniciar	Hay actualizaciones esperando a que el PC se reinicie
+A correção só passa a valer depois de reiniciar.	La corrección solo se aplica después de reiniciar.
+Reinicie o computador.	Reinicia el equipo.
+Rede Wi-Fi salva sem proteção: {}	Red Wi-Fi guardada sin protección: {}
+O PC se conecta sozinho a qualquer rede com esse nome, inclusive uma falsa criada por um atacante.	El PC se conecta solo a cualquier red con ese nombre, incluida una falsa creada por un atacante.
+Configurações > Rede e Internet > Wi-Fi > Gerenciar redes conhecidas: esqueça esta rede.	Configuración > Red e Internet > Wi-Fi > Administrar redes conocidas: olvida esta red.
+executável Windows (PE)	ejecutable de Windows (PE)
+executável Linux (ELF)	ejecutable de Linux (ELF)
+executável macOS (Mach-O)	ejecutable de macOS (Mach-O)
+atalho do Windows (LNK)	acceso directo de Windows (LNK)
+documento OLE/instalador MSI	documento OLE/instalador MSI
+arquivo ZIP	archivo ZIP
+arquivo RAR	archivo RAR
+arquivo 7z	archivo 7z
+arquivo gzip	archivo gzip
+imagem PNG	imagen PNG
+imagem JPEG	imagen JPEG
+imagem GIF	imagen GIF
+Nome de arquivo com caractere que inverte o texto	Nombre de archivo con un carácter que invierte el texto
+Truque usado para um .exe aparecer como .pdf ou .jpg no Explorer.	Truco usado para que un .exe aparezca como .pdf o .jpg en el Explorador.
+Não abra. Apague ou envie para quarentena.	No lo abras. Bórralo o envíalo a cuarentena.
+Arquivo .{} que na verdade é {}	Archivo .{} que en realidad es {}
+A extensão diz que é inofensivo, mas o conteúdo executa código.	La extensión dice que es inofensivo, pero el contenido ejecuta código.
+Extensão dupla: .{}.{}	Extensión doble: .{}.{}
+Com 'ocultar extensões' ligado no Windows, este arquivo aparece como se fosse só o primeiro tipo.	Con 'ocultar extensiones' activado en Windows, este archivo aparece como si fuera solo del primer tipo.
+Confirme a origem antes de abrir.	Confirma el origen antes de abrirlo.
+Nome com muitos espaços antes da extensão executável	Nombre con muchos espacios antes de la extensión ejecutable
+câmera	cámara
+App da Loja usou {}	Una app de la Tienda usó {}
+Programa usou {}	Un programa usó {}
+Se você confia neste programa: mortalbow trust <trecho do caminho>. Se não reconhece, feche-o e investigue.	Si confías en este programa: mortalbow trust <parte de la ruta>. Si no lo reconoces, ciérralo e investiga.
+Arquivo de teste de antivírus	Archivo de prueba de antivirus
+Malware conhecido	Malware conocido
+Apague ou envie para quarentena.	Bórralo o envíalo a cuarentena.
+YARA não concluiu neste arquivo	YARA no terminó en este archivo
+Malware conhecido: {}	Malware conocido: {}
+Driver vulnerável conhecido: {}	Controlador vulnerable conocido: {}
+arquivo grande: só nome, tipo e hash	archivo grande: solo nombre, tipo y hash
+Chave SSH privada sem senha	Clave SSH privada sin contraseña
+Proteja com senha: ssh-keygen -p -f <arquivo>. Qualquer programa rodando como você consegue copiar esta chave.	Protégela con contraseña: ssh-keygen -p -f <archivo>. Cualquier programa que se ejecute como tú puede copiar esta clave.
+Credencial da AWS em texto puro	Credencial de AWS en texto plano
+Use 'aws sso login' ou um cofre de credenciais em vez de chave fixa no arquivo.	Usa 'aws sso login' o un almacén de credenciales en lugar de una clave fija en el archivo.
+Senha/token do Git em texto puro	Contraseña/token de Git en texto plano
+Troque para o Git Credential Manager: git config --global credential.helper manager.	Cambia a Git Credential Manager: git config --global credential.helper manager.
+Token do npm em texto puro	Token de npm en texto plano
+Revogue o token no npmjs.com e use 'npm login' só quando for publicar.	Revoca el token en npmjs.com y usa 'npm login' solo cuando vayas a publicar.
+Senha/token do PyPI em texto puro	Contraseña/token de PyPI en texto plano
+Use token com escopo de um projeto só, ou o cofre do sistema (keyring).	Usa un token limitado a un solo proyecto, o el almacén del sistema (keyring).
+Senhas em texto puro no .netrc	Contraseñas en texto plano en .netrc
+Remova as entradas que não usa; prefira tokens com validade.	Quita las entradas que no usas; prefiere tokens con caducidad.
+Senhas em texto puro no _netrc	Contraseñas en texto plano en _netrc
+Login do Docker guardado no arquivo de configuração	Inicio de sesión de Docker guardado en el archivo de configuración
+Configure um credential helper (credsStore) para tirar o login do arquivo.	Configura un credential helper (credsStore) para sacar el inicio de sesión del archivo.
+Regra YARA: {}	Regla YARA: {}
+Parando a versão anterior...	Deteniendo la versión anterior...
+a versão anterior não parou a tempo; reinicie o computador e tente de novo	la versión anterior no se detuvo a tiempo; reinicia el equipo e inténtalo de nuevo
+não gravei {} ({}). Se a janela do MortalBow estiver aberta, feche-a e tente de novo.	no se pudo escribir {} ({}). Si la ventana de MortalBow está abierta, ciérrala e inténtalo de nuevo.
+{} não ficou igual ao original depois de gravado	{} no quedó igual que el original después de escribirlo
+este instalador foi montado sem os programas dentro. Gere de novo com build-instalador.bat	este instalador se generó sin los programas dentro. Genéralo de nuevo con build-instalador.bat
+Fechando o MortalBow que estava aberto...	Cerrando el MortalBow que estaba abierto...
+Copiando os programas para {}...	Copiando los programas a {}...
+o programa principal	el programa principal
+a interface	la interfaz
+Ligando a proteção...	Activando la protección...
+não consegui rodar o programa instalado: {}	no se pudo ejecutar el programa instalado: {}
+a instalação não terminou. Veja as mensagens acima.	la instalación no terminó. Consulta los mensajes de arriba.
+o MortalBow só é instalado no Windows	MortalBow solo se instala en Windows
+Atualizar o MortalBow	Actualizar MortalBow
+Já existe uma versão instalada. Suas configurações e a quarentena serão mantidas.	Ya hay una versión instalada. Se conservarán tu configuración y la cuarentena.
+Instalar o MortalBow	Instalar MortalBow
+Proteção para o seu computador: vigia arquivos, bloqueia ameaças da internet e avisa quando algo estranho acontece.	Protección para tu equipo: vigila archivos, bloquea amenazas de internet y avisa cuando ocurre algo extraño.
+Instalando	Instalando
+Leva menos de um minuto. Não feche esta janela.	Tarda menos de un minuto. No cierres esta ventana.
+Pronto! Você está protegido	¡Listo! Estás protegido
+O MortalBow já está vigiando este computador e liga sozinho junto com o Windows.	MortalBow ya está vigilando este equipo y se inicia solo con Windows.
+A instalação não terminou	La instalación no terminó
+Veja abaixo o que aconteceu. Você pode tentar de novo.	Mira abajo lo que ocurrió. Puedes intentarlo de nuevo.
+versão {}	versión {}
+Fechar	Cerrar
+Fica em Arquivos de Programas	Queda en Archivos de programa
+Pasta que só o administrador altera.	Carpeta que solo el administrador puede modificar.
+Liga sozinho com o Windows	Se inicia solo con Windows
+A proteção começa junto com o computador.	La protección empieza junto con el equipo.
+Nada é enviado para a internet	No se envía nada a internet
+O MortalBow funciona só no seu computador.	MortalBow funciona solo en tu equipo.
+Atalho na área de trabalho	Acceso directo en el escritorio
+O atalho no Menu Iniciar é sempre criado.	El acceso directo del menú Inicio se crea siempre.
+Atualizar	Actualizar
+Instalar	Instalar
+Cancelar	Cancelar
+Começando...	Empezando...
+Detalhes da instalação	Detalles de la instalación
+Abrir o MortalBow	Abrir MortalBow
+Tentar de novo	Intentar de nuevo
+O Windows não deu permissão de administrador. Clique com o botão direito no instalador e escolha "Executar como administrador".	Windows no dio permiso de administrador. Haz clic derecho en el instalador y elige "Ejecutar como administrador".
+Para instalar é preciso permitir quando o Windows perguntar. Abra o instalador de novo e clique em "Sim".	Para instalar hay que permitirlo cuando Windows pregunte. Abre el instalador de nuevo y haz clic en "Sí".
+não achei o programa mortalbow.exe ao lado da interface	no se encontró el programa mortalbow.exe junto a la interfaz
+não achei mortalbow.exe ao lado da interface	no se encontró mortalbow.exe junto a la interfaz
+falhou: {}	falló: {}
+Perigo	Peligro
+Importante	Importante
+Atenção	Atención
+Aviso	Aviso
+Informação	Información
+agora há pouco	hace un momento
+há {} min	hace {} min
+há {} h	hace {} h
+há {} dias	hace {} días
+menos de 1 min	menos de 1 min
+Não achei o programa mortalbow.exe ao lado da interface. Reinstale o MortalBow.	No se encontró el programa mortalbow.exe junto a la interfaz. Reinstala MortalBow.
+Não consegui iniciar a verificação: {}	No se pudo iniciar el análisis: {}
+A verificação parou antes de terminar. Tente de novo.	El análisis se detuvo antes de terminar. Inténtalo de nuevo.
+Computador inteiro	Todo el equipo
+Pedido enviado. Se o Windows perguntar, confirme.	Solicitud enviada. Si Windows pregunta, confirma.
+Não foi feito: {}	No se hizo: {}
+Não instalado	No instalado
+O MortalBow não está instalado por completo	MortalBow no está instalado por completo
+A proteção em tempo real não existe neste computador. Abra o instalador de novo.	La protección en tiempo real no existe en este equipo. Abre el instalador de nuevo.
+Desligado	Desactivada
+A proteção está desligada	La protección está desactivada
+Ninguém está vigiando o computador agora. Os bloqueios da internet continuam valendo.	Nadie está vigilando el equipo ahora. Los bloqueos de internet siguen vigentes.
+Ligar a proteção	Activar la protección
+Internet cortada	Internet cortado
+A internet está cortada	Internet está cortado
+Toda a rede deste computador foi cortada. Nada entra nem sai.	Se cortó toda la red de este equipo. No entra ni sale nada.
+Religar a internet	Reconectar internet
+1 alerta precisa da sua atenção	1 alerta necesita tu atención
+{} alertas precisam da sua atenção	{} alertas necesitan tu atención
+Clique em um alerta ao lado para ver o que foi encontrado e o que fazer.	Haz clic en una alerta al lado para ver qué se encontró y qué hacer.
+Protegido	Protegido
+Você está protegido	Estás protegido
+O MortalBow está vigiando o computador. Nenhum problema encontrado.	MortalBow está vigilando el equipo. No se encontró ningún problema.
+Resolver agora	Resolver ahora
+Verificar o computador agora	Analizar el equipo ahora
+Verificação rápida	Análisis rápido
+Tempo real	Tiempo real
+Ligada	Activada
+Desligada	Desactivada
+Bloqueando	Bloqueando
+Sem pasta	Sin carpeta
+Vigiando	Vigilando
+Parado	Detenido
+Protegendo	Protegiendo
+Sua proteção	Tu protección
+Ajustar	Ajustar
+Ações rápidas	Acciones rápidas
+Verificar	Analizar
+Documentos	Documentos
+Wi-Fi público	Wi-Fi público
+Quarentena	Cuarentena
+Histórico	Historial
+Religar rede	Reconectar red
+Cortar rede	Cortar red
+Meus documentos	Mis documentos
+Atividade recente	Actividad reciente
+Precisa da sua atenção	Necesita tu atención
+Ver tudo	Ver todo
+Já vi	Visto
+Tudo tranquilo	Todo tranquilo
+Nenhum alerta até agora.	Ninguna alerta hasta ahora.
+Não achei essas pastas neste computador.	No se encontraron esas carpetas en este equipo.
+{} em {} disco(s) · cerca de {}	{} en {} disco(s) · unos {}
+Todos os discos. Pode levar mais de uma hora.	Todos los discos. Puede tardar más de una hora.
+Arquivos baixados e área de trabalho. Poucos minutos.	Archivos descargados y escritorio. Pocos minutos.
+Documentos, imagens e vídeos.	Documentos, imágenes y vídeos.
+O que verificar	Qué analizar
+Outra pasta	Otra carpeta
+Escolha uma pasta específica.	Elige una carpeta concreta.
+pasta escolhida	carpeta elegida
+Essa pasta não existe. Confira o caminho.	Esa carpeta no existe. Revisa la ruta.
+Você pode continuar usando o computador durante a verificação.	Puedes seguir usando el equipo durante el análisis.
+Resultado	Resultado
+MortalBow {} — resultado da verificação: {} item(ns)	MortalBow {} — resultado del análisis: {} elemento(s)
+Copiar	Copiar
+Resultado copiado. Cole onde quiser com Ctrl+V.	Resultado copiado. Pégalo donde quieras con Ctrl+V.
+Salvar	Guardar
+Salvo em {}	Guardado en {}
+Não salvei: {}	No se pudo guardar: {}
+Verificando: {}	Analizando: {}
+{}% · {} de {} · faltam cerca de {}	{}% · {} de {} · faltan unos {}
+Calculando o tempo... {} para verificar.	Calculando el tiempo... {} por analizar.
+{} arquivos verificados em {} min {} s.	{} archivos analizados en {} min {} s.
+Parar a verificação	Detener el análisis
+A verificação não terminou	El análisis no terminó
+Verificação interrompida	Análisis interrumpido
+Você parou a verificação antes do fim.	Detuviste el análisis antes del final.
+{} arquivos verificados em {}.	{} archivos analizados en {}.
+{} não puderam ser lidos.	{} no se pudieron leer.
+Nenhuma ameaça encontrada	No se encontraron amenazas
+Nada grave	Nada grave
+1 item para você ver	1 elemento para revisar
+{} itens para você ver	{} elementos para revisar
+· {} leve(s) · {} arquivos	· {} leve(s) · {} archivos
+· {} arquivos verificados	· {} archivos analizados
+Prender os graves ({})	Aislar los graves ({})
+Manda de uma vez para a quarentena os vírus confirmados e os alertas altos. Arquivos do Windows e de programas instalados ficam de fora. Dá para devolver depois.	Envía de una vez a la cuarentena los virus confirmados y las alertas altas. Los archivos de Windows y de programas instalados quedan fuera. Se pueden devolver después.
+O que fazer	Qué hacer
+O arquivo fica preso e não consegue rodar. Dá para devolver depois.	El archivo queda retenido y no puede ejecutarse. Se puede devolver después.
+Nenhuma verificação ainda	Ningún análisis todavía
+Escolha o que verificar. O resultado aparece aqui.	Elige qué analizar. El resultado aparece aquí.
+Proteção	Protección
+Proteção em tempo real	Protección en tiempo real
+Vigia arquivos novos, programas suspeitos e drivers perigosos.	Vigila archivos nuevos, programas sospechosos y controladores peligrosos.
+Ligar	Activar
+Prender ameaças automaticamente	Aislar amenazas automáticamente
+Vírus confirmado vai direto para a quarentena, sem perguntar.	Un virus confirmado va directo a cuarentena, sin preguntar.
+Proteção contra sequestro de arquivos	Protección contra el secuestro de archivos
+Avisa na hora se um vírus de resgate (ransomware) mexer nos seus Documentos.	Avisa al instante si un ransomware toca tus Documentos.
+Bloquear ameaças conhecidas	Bloquear amenazas conocidas
+Impede contato com milhares de endereços usados por golpistas e vírus.	Impide el contacto con miles de direcciones usadas por estafadores y virus.
+Modo Wi-Fi público	Modo Wi-Fi público
+Em cafés, hotéis e aeroportos: ninguém na rede se conecta ao seu computador.	En cafés, hoteles y aeropuertos: nadie en la red puede conectarse a tu equipo.
+Privacidade	Privacidad
+Avisar uso da câmera e do microfone	Avisar del uso de la cámara y el micrófono
+Mostra um aviso quando um programa começar a usá-los.	Muestra un aviso cuando un programa empieza a usarlos.
+Menos coleta de dados pelo Windows	Menos recopilación de datos por Windows
+Bloqueia o envio de dados de uso (telemetria) à Microsoft.	Bloquea el envío de datos de uso (telemetría) a Microsoft.
+Emergência	Emergencia
+Cortar a internet	Cortar internet
+Isola este computador na hora, se achar que está sendo invadido.	Aísla este equipo al instante si crees que lo están invadiendo.
+Cortar agora	Cortar ahora
+Arquivos presos	Archivos retenidos
+A quarentena está vazia	La cuarentena está vacía
+Quando o MortalBow prender um arquivo, ele aparece aqui para você decidir o que fazer.	Cuando MortalBow retenga un archivo, aparecerá aquí para que decidas qué hacer.
+{} · preso {} · {}	{} · retenido {} · {}
+Apagar	Borrar
+Apaga para sempre.	Lo borra para siempre.
+Devolver	Devolver
+Só devolva se tiver certeza de que o arquivo é seguro.	Devuélvelo solo si estás seguro de que el archivo es seguro.
+Alertas	Alertas
+Tudo	Todo
+Clique em uma linha para ver os detalhes.	Haz clic en una fila para ver los detalles.
+Nada por aqui	Nada por aquí
+Nenhum alerta até agora. Isso é bom.	Ninguna alerta hasta ahora. Eso es bueno.
+Auditorias	Auditorías
+Para quem conhece redes e Windows · versão {} · dados em {}	Para quien conoce redes y Windows · versión {} · datos en {}
+Regras	Reglas
+Livre	Libre
+Restrito	Restringido
+Tudo sai, menos o bloqueado.	Todo sale, menos lo bloqueado.
+Nada sai, menos o permitido.	Nada sale, menos lo permitido.
+Bloquear	Bloquear
+Permitir	Permitir
+C:\\pasta\\app.exe  ou  1.2.3.0/24	C:\\carpeta\\app.exe  o  1.2.3.0/24
+Nenhuma regra	Ninguna regla
+Digite um programa ou endereço acima para permitir ou bloquear.	Escribe arriba un programa o una dirección para permitirlo o bloquearlo.
+Remover	Quitar
+Listas de bloqueio	Listas de bloqueo
+{} endereços bloqueados	{} direcciones bloqueadas
+Drivers e proteções	Controladores y protecciones
+Drivers vulneráveis e proteções do Windows.	Controladores vulnerables y protecciones de Windows.
+Configuração do Windows	Configuración de Windows
+Nota de segurança e o que corrigir.	Puntuación de seguridad y qué corregir.
+Senhas e chaves expostas	Contraseñas y claves expuestas
+Segredos guardados em texto puro.	Secretos guardados en texto plano.
+Câmera e microfone	Cámara y micrófono
+Quem usou e quando.	Quién los usó y cuándo.
+Extensões dos navegadores	Extensiones de los navegadores
+As que leem todos os sites ou vieram de fora da loja.	Las que leen todos los sitios o vinieron de fuera de la tienda.
+DNS em uso	DNS en uso
+Qual DNS o Windows e cada navegador usam.	Qué DNS usan Windows y cada navegador.
+MortalBow {} — extensões dos navegadores: {} item(ns)	MortalBow {} — extensiones de los navegadores: {} elemento(s)
+Corrigir tudo	Corregir todo
+Nada para corrigir automaticamente. O que sobra na auditoria precisa da sua decisão.	Nada que corregir automáticamente. Lo que queda en la auditoría necesita tu decisión.
+Ajusta a configuração do Windows. Mostra a lista antes de fazer.	Ajusta la configuración de Windows. Muestra la lista antes de hacerlo.
+Nenhuma extensão instalada por você	Ninguna extensión instalada por ti
+Procurei no Chrome, Edge, Brave, Vivaldi, Opera e Firefox.	Busqué en Chrome, Edge, Brave, Vivaldi, Opera y Firefox.
+Nada fora do comum	Nada fuera de lo común
+1 item para conferir	1 elemento para comprobar
+{} itens para conferir	{} elementos para comprobar
+· {} no total	· {} en total
+Escolha uma auditoria	Elige una auditoría
+Nenhuma delas muda nada no sistema.	Ninguna de ellas cambia nada en el sistema.
+Desinstalar o MortalBow?	¿Desinstalar MortalBow?
+A proteção em tempo real e todos os bloqueios de internet serão removidos.	Se quitarán la protección en tiempo real y todos los bloqueos de internet.
+Apagar também meus dados	Borrar también mis datos
+Configurações, histórico e quarentena.	Configuración, historial y cuarentena.
+Desinstalar	Desinstalar
+Manter instalado	Mantener instalado
+Não foi desinstalado: {}	No se desinstaló: {}
+Aparência	Apariencia
+Escolha as cores do MortalBow. A proteção é a mesma em todos os temas.	Elige los colores de MortalBow. La protección es la misma en todos los temas.
+Fundo em movimento	Fondo en movimiento
+As cores do fundo se movem devagar. Para sozinho quando a janela não está em uso.	Los colores del fondo se mueven despacio. Se detiene solo cuando la ventana no está en uso.
+Pronto	Listo
+Perfil: {}	Perfil: {}
+O MortalBow não mexe no navegador: ele abre a página certa e você decide lá.	MortalBow no toca el navegador: abre la página correcta y tú decides ahí.
+Abrir no {}	Abrir en {}
+Abrir em {}	Abrir en {}
+Abrindo o {}. Na página que abrir, clique em Remover na extensão que quiser tirar.	Abriendo {}. En la página que se abra, haz clic en Quitar en la extensión que quieras eliminar.
+Não consegui abrir o navegador. Abra o menu dele e entre em Extensões.	No se pudo abrir el navegador. Abre su menú y entra en Extensiones.
+Sem mais detalhes.	Sin más detalles.
+Bloquear sempre	Bloquear siempre
+Permitir este programa	Permitir este programa
+Há uma verificação em andamento	Hay un análisis en curso
+Se você sair do MortalBow agora, a verificação é cancelada e o que já foi verificado se perde. Minimizando, ela continua.	Si sales de MortalBow ahora, el análisis se cancela y se pierde lo ya analizado. Minimizado, continúa.
+Continuar verificando	Seguir analizando
+Minimizar	Minimizar
+Sair e cancelar	Salir y cancelar
+Corrigir a configuração do Windows?	¿Corregir la configuración de Windows?
+O MortalBow vai fazer estes ajustes. São seguros e podem ser desfeitos nas configurações do Windows.	MortalBow hará estos ajustes. Son seguros y se pueden deshacer en la configuración de Windows.
+O que pode atrapalhar algum programa fica de fora e continua na auditoria, com o passo a passo.	Lo que pueda estorbar a algún programa queda fuera y sigue en la auditoría, con el paso a paso.
+Correções pedidas. O resultado aparece aqui em alguns segundos.	Correcciones solicitadas. El resultado aparece aquí en unos segundos.
+Cortar a internet?	¿Cortar internet?
+Nada entra nem sai deste computador até você religar em Proteções.	No entra ni sale nada de este equipo hasta que reconectes en Protecciones.
+Apagar para sempre?	¿Borrar para siempre?
+"{}" será apagado da quarentena. Não dá para desfazer.	"{}" se borrará de la cuarentena. No se puede deshacer.
+e outros	y otros
+Prender os alertas graves?	¿Aislar las alertas graves?
+{} arquivo(s) vão para a quarentena: {}. Arquivos do Windows e de programas instalados ficam de fora. Dá para devolver depois, na aba Quarentena.	{} archivo(s) irán a la cuarentena: {}. Los archivos de Windows y de programas instalados quedan fuera. Se pueden devolver después, en la pestaña Cuarentena.
+Prender	Aislar
+Este arquivo é de um programa instalado	Este archivo es de un programa instalado
+"{}" faz parte de um programa instalado ou do Windows. Não é um vírus confirmado, só uma suspeita. Prender pode fazer o programa parar de funcionar.	"{}" forma parte de un programa instalado o de Windows. No es un virus confirmado, solo una sospecha. Aislarlo puede hacer que el programa deje de funcionar.
+Prender mesmo assim	Aislar de todos modos
+Driver com falha conhecida	Controlador con un fallo conocido
+"{}" é de um programa legítimo instalado, mas tem uma falha que vírus podem aproveitar. Se você usa o programa, pode manter. Se não usa, desinstale o programa pelo Windows. Não prenda o arquivo: o programa quebraria.	"{}" es de un programa legítimo instalado, pero tiene un fallo que los virus pueden aprovechar. Si usas el programa, puedes mantenerlo. Si no, desinstala el programa desde Windows. No aísles el archivo: el programa se rompería.
+Abrir a lista de programas	Abrir la lista de programas
+O MortalBow continua aberto	MortalBow sigue abierto
+Ele fica aqui, perto do relógio. Clique no ícone para abrir; botão direito para sair.	Queda aquí, cerca del reloj. Haz clic en el icono para abrirlo; clic derecho para salir.
+Início	Inicio
+Proteções	Protecciones
+Avançado	Avanzado
+Aparência: cores do aplicativo	Apariencia: colores de la aplicación
+Verificando {}%	Analizando {}%
+Verificando · {} arquivos	Analizando · {} archivos
+Ver a verificação em andamento	Ver el análisis en curso
+Procura arquivos perigosos ou disfarçados.	Busca archivos peligrosos o disfrazados.
+Toda mudança pede a confirmação do Windows.	Cada cambio pide la confirmación de Windows.
+Arquivos presos não conseguem rodar nem fazer mal.	Los archivos retenidos no pueden ejecutarse ni hacer daño.
+Tudo o que o MortalBow encontrou ou fez.	Todo lo que MortalBow encontró o hizo.
+Regras de firewall e auditorias.	Reglas de firewall y auditorías.
+Próxima página	Página siguiente
+Página anterior	Página anterior
+Página {} de {} · {} itens	Página {} de {} · {} elementos
+Restaurar	Restaurar
+Maximizar	Maximizar
+MortalBow — protegendo este computador	MortalBow — protegiendo este equipo
+Sair	Salir
+[CRITICO] {}	[CRÍTICO] {}
+[MEDIO] {}	[MEDIO] {}
+[BAIXO] {}	[BAJO] {}
+{} [CRITICO] {}	{} [CRÍTICO] {}
+{} [BAIXO] {}	{} [BAJO] {}
+ligado	activado
+desligado	desactivado
+nenhuma	ninguna
+nenhum	ninguno
+sim	sí
+Idioma	Idioma
+Automático	Automático
+Automático usa o idioma do Windows. O que o MortalBow não tiver aparece em inglês.	Automático usa el idioma de Windows. Lo que MortalBow no tenga aparece en inglés.
+Anti-sequestro	Antisecuestro
+[ALTO] {}	[ALTO] {}
+{} [ALTO] {}	{} [ALTO] {}
+{} [MEDIO] {}	{} [MEDIO] {}
+Avisar quando houver versão nova	Avisarme cuando haya una versión nueva
+Uma vez por dia, pergunta ao GitHub qual é a versão mais nova. Não envia nada do seu computador e não baixa nada sozinho.	Una vez al día, pregunta a GitHub cuál es la versión más nueva. No envía nada de tu equipo y no descarga nada por sí solo.
+Versão {} disponível	Versión {} disponible
+Versão nova	Versión nueva
+Abre a página da versão nova no GitHub. Nada é baixado sozinho.	Abre la página de la versión nueva en GitHub. No se descarga nada por sí solo.
+endereço recusado	dirección rechazada
+não consegui abrir o navegador	no pude abrir el navegador

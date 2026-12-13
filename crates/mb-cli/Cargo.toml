@@ -1,0 +1,27 @@
+[package]
+name = "mb-cli"
+description = "MortalBow: command line and service"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "mortalbow"
+path = "src/main.rs"
+
+[features]
+default = ["yara"]
+yara = ["mb-core/yara"]
+
+[dependencies]
+mb-core = { path = "../mb-core", default-features = false }
+notify = { version = "=9.0.0", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "=0.56.0"
+windows-service = "=0.8.1"
+mb-win = { path = "../mb-win" }
+
+[build-dependencies]
+winresource = { version = "=0.1.34", default-features = false }
