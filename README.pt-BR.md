@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="MortalBow: proteção contra malware para Windows, escrita em Rust puro" width="100%">
 
-### Uma segunda camada de proteção ao lado do Microsoft Defender, feita para quem não é especialista em segurança.
+### Pega o truque que hackers usam para desligar seu antivírus. Grátis, código aberto, nenhum rastreamento.
 
 ![Preço: grátis](https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-brightgreen) ![Status: primeira versão](https://img.shields.io/badge/status-primeira%20vers%C3%A3o-orange) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue) ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0b3a52) ![Rust](https://img.shields.io/badge/Rust-100%25-b7410e) ![Sem telemetria](https://img.shields.io/badge/telemetria-nenhuma-2ea44f)
 
