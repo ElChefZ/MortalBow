@@ -6,6 +6,10 @@
 
 ![Price: free](https://img.shields.io/badge/price-free-brightgreen) ![Status: early release](https://img.shields.io/badge/status-early%20release-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0b3a52) ![Rust](https://img.shields.io/badge/Rust-100%25-b7410e) ![No telemetry](https://img.shields.io/badge/telemetry-none-2ea44f)
 
+<a href="https://github.com/ElChefZ/MortalBow/releases/latest/download/MortalBow-Setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-MortalBow--Setup.exe-36D9C6?style=for-the-badge&logo=windows&logoColor=white&labelColor=062A4A" alt="Download MortalBow for Windows" height="44"></a>
+
+<sub>Windows 10/11 · free · <a href="https://github.com/ElChefZ/MortalBow/releases/latest">all downloads and SHA-256</a></sub>
+
 **🌐 English** · [Português (BR)](README.pt-BR.md) · [Español](README.es.md)
 
 </div>
